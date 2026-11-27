@@ -5,7 +5,8 @@
 ## Key Information
 - **Application Name**: Koshtu (Кошту)
 - **Primary Domain**: https://www.koshtu.online
-- **Platforms**: iOS (Apple App Store), Android (Google Play)
+- **Platforms**: Android (Google Play), iOS (Apple App Store — coming soon)
+- **Google Play Store URL**: https://play.google.com/store/apps/details?id=online.koshtu.app
 - **Category**: Personal Finance / Expense Tracking / Debt Payoff
 - **Pricing**: Free to download / Freemium
 - **Privacy Model**: 100% Offline, Local Storage on device (AsyncStorage). Zero server tracking, no bank credentials or transaction syncing required.

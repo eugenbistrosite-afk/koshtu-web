@@ -1059,6 +1059,29 @@ p, li, dd, blockquote,
   text-align: left;
 }
 
+.store-badge.is-coming-soon {
+  background-color: rgba(17, 24, 39, 0.72);
+  border: 1px dashed rgba(255, 255, 255, 0.28);
+  cursor: default;
+  user-select: none;
+}
+
+.store-badge.is-coming-soon:hover,
+.store-badge.is-coming-soon:active {
+  transform: none;
+  background-color: rgba(17, 24, 39, 0.72);
+}
+
+.store-badge.is-coming-soon svg {
+  opacity: 0.75;
+}
+
+.store-soon-pill {
+  color: #5CE6B5;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
 /* ==========================================================================
    Hero Section — Smooth Sky Ice to White Gradient Canvas
    ========================================================================== */

@@ -186,7 +186,7 @@
 
       footer_desc:
         'Твій спокійний денний ліміт та трекер повернення боргів із приватним збереженням даних на смартфоні.',
-      badge_apple_top: 'Завантажити в',
+      badge_apple_top: 'Скоро реліз',
       badge_google_top: 'Завантажити в',
       footer_copy: '© 2026 Koshtu.app. Всі права захищені.',
       footer_about: 'Про розробника',
@@ -489,7 +489,7 @@
 
       footer_desc:
         'Your calm daily spending limit and debt payoff tracker with private on-device storage.',
-      badge_apple_top: 'Download on the',
+      badge_apple_top: 'Coming soon',
       badge_google_top: 'Get it on',
       footer_copy: '© 2026 Koshtu.app. All rights reserved.',
       footer_about: 'About Developer',
