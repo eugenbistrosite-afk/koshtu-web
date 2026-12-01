@@ -2112,6 +2112,37 @@ p, li, dd, blockquote,
   box-shadow: none;
 }
 
+.footer-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-200);
+}
+
+.wall-badge-link {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: var(--radius-lg);
+  transition: transform 250ms var(--ease-out-weighted), opacity 250ms var(--ease-out-weighted);
+}
+
+.wall-badge-link:hover {
+  transform: translateY(-2px);
+}
+
+.wall-badge-link:active {
+  transform: translateY(0);
+}
+
+.wall-badge-link img {
+  display: block;
+  height: 44px;
+  width: auto;
+  max-width: 100%;
+}
+
 .footer-links {
   display: flex;
   flex-wrap: wrap;

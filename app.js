@@ -660,6 +660,19 @@
   let rebuildScrollComposeRef = null;
   let computeStickyTopRef = null;
 
+  const wallBadgeVariants = {
+    uk: {
+      href: 'https://wall.sololemonx.com/koshtu-app-3osr?utm_source=wall-badge',
+      src: 'https://wall.sololemonx.com/wall-badges/uk-light.png',
+      alt: 'Ми на wall. Вітрина проєктів фаундерів від solo lemon.'
+    },
+    en: {
+      href: 'https://wall.sololemonx.com/en/koshtu-app-3osr?utm_source=wall-badge',
+      src: 'https://wall.sololemonx.com/wall-badges/en-light.png',
+      alt: 'We’re on wall. A showcase for founder projects by solo lemon.'
+    }
+  };
+
   const applyLanguage = (lang) => {
     const dict = translations[lang] || translations.uk;
     currentLang = lang;
@@ -711,6 +724,17 @@
       const key = el.getAttribute('data-i18n-placeholder');
       if (key && typeof dict[key] === 'string') {
         el.setAttribute('placeholder', dict[key]);
+      }
+    });
+
+    /* Update wall. footer badge for active locale (light-theme site) */
+    const wallVariant = wallBadgeVariants[lang] || wallBadgeVariants.uk;
+    document.querySelectorAll('[data-wall-badge]').forEach((badgeLink) => {
+      badgeLink.setAttribute('href', wallVariant.href);
+      const badgeImg = badgeLink.querySelector('img');
+      if (badgeImg) {
+        badgeImg.setAttribute('src', wallVariant.src);
+        badgeImg.setAttribute('alt', wallVariant.alt);
       }
     });
 
