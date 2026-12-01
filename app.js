@@ -205,10 +205,14 @@
       blog_all_heading: 'Усі статті',
       blog_filter_all: 'Усі',
       blog_filter_finance: 'Фінанси',
+      blog_filter_psychology: 'Психологія',
+      blog_filter_budgeting: 'Бюджет',
       blog_filter_savings: 'Економія',
       blog_filter_investing: 'Інвестиції',
       blog_filter_debts: 'Борги',
       blog_cat_finance: 'Фінанси',
+      blog_cat_psychology: 'Психологія',
+      blog_cat_budgeting: 'Бюджет',
       blog_cat_savings: 'Економія',
       blog_cat_investing: 'Інвестиції',
       blog_cat_debts: 'Борги',
@@ -538,10 +542,14 @@
       blog_all_heading: 'All articles',
       blog_filter_all: 'All',
       blog_filter_finance: 'Finance',
+      blog_filter_psychology: 'Psychology',
+      blog_filter_budgeting: 'Budgeting',
       blog_filter_savings: 'Savings',
       blog_filter_investing: 'Investing',
       blog_filter_debts: 'Debts',
       blog_cat_finance: 'Finance',
+      blog_cat_psychology: 'Psychology',
+      blog_cat_budgeting: 'Budgeting',
       blog_cat_savings: 'Savings',
       blog_cat_investing: 'Investing',
       blog_cat_debts: 'Debts',
@@ -1480,7 +1488,7 @@
 
     try {
       const urlCategory = new URLSearchParams(window.location.search).get('category');
-      if (urlCategory && ['all', 'finance', 'savings', 'investing', 'debts'].includes(urlCategory)) {
+      if (urlCategory && ['all', 'investing', 'psychology', 'budgeting', 'savings', 'debts'].includes(urlCategory)) {
         applyBlogFilter(urlCategory);
       }
     } catch (_) {

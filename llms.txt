@@ -22,8 +22,10 @@
 
 ## Key Pages & Resources
 - [Home Page](https://www.koshtu.online/): Official landing page, live mobile app preview, interactive demo, and download links.
-- [Financial Blog](https://www.koshtu.online/blog): Bilingual guides on spending psychology, daily budgets, saving, investing reserves, and debt payoff.
+- [Financial Blog](https://www.koshtu.online/blog): Bilingual guides on investing ($100 & DCA, broker checks), spending psychology, Atomic Habits, budgeting systems (50/30/20 & Kakeibo), daily spending limits, saving cushions, and debt payoff.
+- [First $100 & DCA](https://www.koshtu.online/blog/kudy-investuvaty-pershi-100): Rule of 72, Dollar-Cost Averaging, and evaluating P/E, P/B, and ETF Expense Ratio.
 - [Why Money Disappears Faster From Cards](https://www.koshtu.online/blog/chomu-z-kartky-groshi-znykayut-shvydshe): Deep dive into Pain of Paying, Spendception, and daily spending allowances.
+- [Daily Limit Rollover Modes](https://www.koshtu.online/blog/pravylo-shchodennoho-limitu): Snowball, Even Spread, and Hard Limit daily budget models.
 - [About the Developer](https://www.koshtu.online/about): Background, philosophy, and portfolio of creator Eugen Kovalchuk.
 - [Privacy Policy](https://www.koshtu.online/privacy): Complete privacy and offline data retention policy.
 - [Terms & Support](https://www.koshtu.online/terms): Terms of use, subscription management, and user support contact.

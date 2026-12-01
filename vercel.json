@@ -8,7 +8,12 @@
     { "source": "/blog", "destination": "/blog/index.html" },
     { "source": "/blog/", "destination": "/blog/index.html" },
     { "source": "/blog/chomu-z-kartky-groshi-znykayut-shvydshe", "destination": "/blog/chomu-z-kartky-groshi-znykayut-shvydshe.html" },
+    { "source": "/blog/kudy-investuvaty-pershi-100", "destination": "/blog/kudy-investuvaty-pershi-100.html" },
+    { "source": "/blog/chervoni-praportsi-investytsiy", "destination": "/blog/chervoni-praportsi-investytsiy.html" },
+    { "source": "/blog/bytva-dvokh-ya-impulsyvni-pokupky", "destination": "/blog/bytva-dvokh-ya-impulsyvni-pokupky.html" },
     { "source": "/blog/pravylo-shchodennoho-limitu", "destination": "/blog/pravylo-shchodennoho-limitu.html" },
+    { "source": "/blog/metod-mikropokrashchen-atomni-zvychky", "destination": "/blog/metod-mikropokrashchen-atomni-zvychky.html" },
+    { "source": "/blog/50-30-20-kakeibo-chy-pay-yourself-first", "destination": "/blog/50-30-20-kakeibo-chy-pay-yourself-first.html" },
     { "source": "/blog/finansova-podushka-pered-investytsiyamy", "destination": "/blog/finansova-podushka-pered-investytsiyamy.html" },
     { "source": "/blog/snihova-kulya-chy-lavyna", "destination": "/blog/snihova-kulya-chy-lavyna.html" }
   ]

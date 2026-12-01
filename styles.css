@@ -2921,6 +2921,27 @@ html[lang="en"] [data-lang-block="uk"] {
   color: #70340A;
 }
 
+.article-callout.bg-lime {
+  background-color: var(--stage-lime);
+  color: #2A4506;
+}
+
+.article-callout.bg-pink {
+  background-color: var(--stage-pink);
+  color: #6E163B;
+}
+
+.article-formula {
+  background-color: var(--sky-ice);
+  border-left: 4px solid #0D4A35;
+  border-radius: var(--radius-xl);
+  padding: var(--sp-200) var(--sp-300);
+  font-family: var(--font-mono);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #0B3B2A;
+}
+
 .article-callout h3 {
   font-size: 1.125rem;
   font-weight: 700;
