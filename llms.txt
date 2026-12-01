@@ -22,6 +22,8 @@
 
 ## Key Pages & Resources
 - [Home Page](https://www.koshtu.online/): Official landing page, live mobile app preview, interactive demo, and download links.
+- [Financial Blog](https://www.koshtu.online/blog): Bilingual guides on spending psychology, daily budgets, saving, investing reserves, and debt payoff.
+- [Why Money Disappears Faster From Cards](https://www.koshtu.online/blog/chomu-z-kartky-groshi-znykayut-shvydshe): Deep dive into Pain of Paying, Spendception, and daily spending allowances.
 - [About the Developer](https://www.koshtu.online/about): Background, philosophy, and portfolio of creator Eugen Kovalchuk.
 - [Privacy Policy](https://www.koshtu.online/privacy): Complete privacy and offline data retention policy.
 - [Terms & Support](https://www.koshtu.online/terms): Terms of use, subscription management, and user support contact.

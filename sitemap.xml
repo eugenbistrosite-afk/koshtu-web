@@ -41,5 +41,45 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://www.koshtu.online/account-deletion?lang=uk"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.koshtu.online/account-deletion?lang=en"/>
   </url>
+  <url>
+    <loc>https://www.koshtu.online/blog</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.koshtu.online/blog?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koshtu.online/blog?lang=en"/>
+  </url>
+  <url>
+    <loc>https://www.koshtu.online/blog/chomu-z-kartky-groshi-znykayut-shvydshe</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.koshtu.online/blog/chomu-z-kartky-groshi-znykayut-shvydshe?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koshtu.online/blog/chomu-z-kartky-groshi-znykayut-shvydshe?lang=en"/>
+  </url>
+  <url>
+    <loc>https://www.koshtu.online/blog/pravylo-shchodennoho-limitu</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.koshtu.online/blog/pravylo-shchodennoho-limitu?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koshtu.online/blog/pravylo-shchodennoho-limitu?lang=en"/>
+  </url>
+  <url>
+    <loc>https://www.koshtu.online/blog/finansova-podushka-pered-investytsiyamy</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.koshtu.online/blog/finansova-podushka-pered-investytsiyamy?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koshtu.online/blog/finansova-podushka-pered-investytsiyamy?lang=en"/>
+  </url>
+  <url>
+    <loc>https://www.koshtu.online/blog/snihova-kulya-chy-lavyna</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://www.koshtu.online/blog/snihova-kulya-chy-lavyna?lang=uk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koshtu.online/blog/snihova-kulya-chy-lavyna?lang=en"/>
+  </url>
 </urlset>
 

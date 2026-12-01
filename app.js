@@ -20,6 +20,7 @@
       nav_faq: 'Питання',
       nav_delete: 'Видалити дані',
       nav_about: 'Про розробника',
+      nav_blog: 'Блог',
       nav_info: 'Про проєкт',
       nav_cta: 'Спробувати',
       legal_nav_home: 'На головну',
@@ -190,9 +191,38 @@
       badge_google_top: 'Завантажити в',
       footer_copy: '© 2026 Koshtu.app. Всі права захищені.',
       footer_about: 'Про розробника',
+      footer_blog: 'Блог',
       footer_privacy: 'Політика конфіденційності',
       footer_terms: 'Умови використання та підтримка',
       footer_deletion: 'Видалення акаунту',
+
+      /* Blog Hub & Articles */
+      blog_eyebrow: 'Наш блог',
+      blog_title: 'Статті та фінансові інсайти',
+      blog_subtitle:
+        'Практичні розбори про психологію витрат, щоденний ліміт, економію, закриття боргів та перші кроки до інвестицій.',
+      blog_featured_label: 'Обрана стаття',
+      blog_all_heading: 'Усі статті',
+      blog_filter_all: 'Усі',
+      blog_filter_finance: 'Фінанси',
+      blog_filter_savings: 'Економія',
+      blog_filter_investing: 'Інвестиції',
+      blog_filter_debts: 'Борги',
+      blog_cat_finance: 'Фінанси',
+      blog_cat_savings: 'Економія',
+      blog_cat_investing: 'Інвестиції',
+      blog_cat_debts: 'Борги',
+      blog_back_link: 'Усі статті блогу',
+      blog_toc_title: 'Зміст статті',
+      blog_read_next: 'Читайте також',
+      blog_author_role: 'Автор Koshtu',
+      blog_sidebar_title: 'Знай свій ліміт на сьогодні',
+      blog_sidebar_desc:
+        '100% локальний трекер щоденних витрат і боргів без прив’язки банківських карток.',
+      blog_sidebar_btn: 'Завантажити в Google Play',
+      blog_cta_heading: 'Поверни спокійний контроль над бюджетом із Koshtu',
+      blog_cta_desc:
+        'Завантаж безкоштовний застосунок на Android, задай бюджет за 30 секунд і бач свій точний ліміт на сьогодні.',
 
       /* About Developer Page */
       about_badge: 'Creator & Software Engineer',
@@ -323,6 +353,7 @@
       nav_faq: 'FAQ',
       nav_delete: 'Delete data',
       nav_about: 'About Developer',
+      nav_blog: 'Blog',
       nav_info: 'About',
       nav_cta: 'Try free',
       legal_nav_home: 'Home',
@@ -493,9 +524,38 @@
       badge_google_top: 'Get it on',
       footer_copy: '© 2026 Koshtu.app. All rights reserved.',
       footer_about: 'About Developer',
+      footer_blog: 'Blog',
       footer_privacy: 'Privacy Policy',
       footer_terms: 'Terms of Use & Support',
       footer_deletion: 'Account Deletion',
+
+      /* Blog Hub & Articles */
+      blog_eyebrow: 'Our blog',
+      blog_title: 'Stories and financial insights',
+      blog_subtitle:
+        'Practical guides on spending psychology, daily spending limits, saving, debt payoff, and getting ready to invest.',
+      blog_featured_label: 'Featured blog post',
+      blog_all_heading: 'All articles',
+      blog_filter_all: 'All',
+      blog_filter_finance: 'Finance',
+      blog_filter_savings: 'Savings',
+      blog_filter_investing: 'Investing',
+      blog_filter_debts: 'Debts',
+      blog_cat_finance: 'Finance',
+      blog_cat_savings: 'Savings',
+      blog_cat_investing: 'Investing',
+      blog_cat_debts: 'Debts',
+      blog_back_link: 'All blog articles',
+      blog_toc_title: 'On this page',
+      blog_read_next: 'Read next',
+      blog_author_role: 'Creator of Koshtu',
+      blog_sidebar_title: 'Know your safe limit today',
+      blog_sidebar_desc:
+        '100% private offline daily spending limit & debt tracker with zero bank linking.',
+      blog_sidebar_btn: 'Get on Google Play',
+      blog_cta_heading: 'Bring calm control back to your budget with Koshtu',
+      blog_cta_desc:
+        'Download the free Android app, set your first budget in 30 seconds, and see your exact safe allowance for today.',
 
       /* About Developer Page */
       about_badge: 'Creator & Software Engineer',
@@ -659,6 +719,7 @@
   let updateCalculatorRef = null;
   let rebuildScrollComposeRef = null;
   let computeStickyTopRef = null;
+  let checkRevealNowRef = null;
 
   const wallBadgeVariants = {
     uk: {
@@ -738,6 +799,19 @@
       }
     });
 
+    /* Per-page inline bilingual text elements (e.g. blog headings, excerpts & meta) */
+    document.querySelectorAll('[data-text-uk][data-text-en]').forEach((el) => {
+      el.textContent = lang === 'en' ? el.getAttribute('data-text-en') : el.getAttribute('data-text-uk');
+    });
+
+    /* Update document title if bilingual titles are defined on <body> */
+    if (document.body) {
+      const pageTitle = lang === 'en' ? document.body.dataset.titleEn : document.body.dataset.titleUk;
+      if (pageTitle) {
+        document.title = pageTitle;
+      }
+    }
+
     /* Rebuild Typewave character/word scroll-compose spans after text update */
     if (typeof rebuildScrollComposeRef === 'function') {
       rebuildScrollComposeRef();
@@ -751,6 +825,11 @@
     /* Recompute sticky card top offset after translated text changes height */
     if (typeof computeStickyTopRef === 'function') {
       computeStickyTopRef();
+    }
+
+    /* Re-check visible reveal-on-scroll elements after layout changes */
+    if (typeof checkRevealNowRef === 'function') {
+      checkRevealNowRef();
     }
   };
 
@@ -900,6 +979,7 @@
         }
       });
     };
+    checkRevealNowRef = checkVisibleNow;
     checkVisibleNow();
     window.addEventListener('resize', checkVisibleNow, { passive: true });
   } else {
@@ -1366,5 +1446,45 @@
       iconEl.addEventListener('mouseenter', handleMove);
       iconEl.addEventListener('mouseleave', handleLeave);
     });
+  }
+
+  /* 9. Blog Category Filter (Hub Page) */
+  const blogFilterButtons = document.querySelectorAll('[data-blog-filter]');
+  const blogGridCards = document.querySelectorAll('[data-blog-grid] [data-category]');
+
+  if (blogFilterButtons.length > 0 && blogGridCards.length > 0) {
+    const applyBlogFilter = (category) => {
+      const target = category || 'all';
+
+      blogFilterButtons.forEach((btn) => {
+        const isActive = btn.getAttribute('data-blog-filter') === target;
+        btn.classList.toggle('is-active', isActive);
+        btn.setAttribute('aria-pressed', String(isActive));
+      });
+
+      blogGridCards.forEach((card) => {
+        const cardCat = card.getAttribute('data-category');
+        const matches = target === 'all' || cardCat === target;
+        card.classList.toggle('is-filtered-out', !matches);
+        if (matches && card.classList.contains('reveal-on-scroll')) {
+          card.classList.add('is-visible');
+        }
+      });
+    };
+
+    blogFilterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        applyBlogFilter(btn.getAttribute('data-blog-filter'));
+      });
+    });
+
+    try {
+      const urlCategory = new URLSearchParams(window.location.search).get('category');
+      if (urlCategory && ['all', 'finance', 'savings', 'investing', 'debts'].includes(urlCategory)) {
+        applyBlogFilter(urlCategory);
+      }
+    } catch (_) {
+      /* ignore URL parsing errors */
+    }
   }
 })();

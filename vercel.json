@@ -4,7 +4,13 @@
     { "source": "/about", "destination": "/about.html" },
     { "source": "/privacy", "destination": "/privacy.html" },
     { "source": "/terms", "destination": "/terms.html" },
-    { "source": "/account-deletion", "destination": "/account-deletion.html" }
+    { "source": "/account-deletion", "destination": "/account-deletion.html" },
+    { "source": "/blog", "destination": "/blog/index.html" },
+    { "source": "/blog/", "destination": "/blog/index.html" },
+    { "source": "/blog/chomu-z-kartky-groshi-znykayut-shvydshe", "destination": "/blog/chomu-z-kartky-groshi-znykayut-shvydshe.html" },
+    { "source": "/blog/pravylo-shchodennoho-limitu", "destination": "/blog/pravylo-shchodennoho-limitu.html" },
+    { "source": "/blog/finansova-podushka-pered-investytsiyamy", "destination": "/blog/finansova-podushka-pered-investytsiyamy.html" },
+    { "source": "/blog/snihova-kulya-chy-lavyna", "destination": "/blog/snihova-kulya-chy-lavyna.html" }
   ]
 }
 
