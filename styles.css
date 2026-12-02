@@ -21,6 +21,7 @@
   --stage-peach: #FFE0B5;     /* "Петро" debt card color */
   --stage-lime: #D4F78B;      /* "Міхал" debt card color */
   --stage-lavender: #E2D6FF;  /* App color picker lavender */
+  --stage-red: #FFD4D4;       /* Debts category color */
 
   /* Status & Functional Colors */
   --green-progress: #10B981;
@@ -2543,6 +2544,7 @@ html[lang="en"] [data-lang-block="uk"] {
   position: relative;
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   justify-content: space-between;
   gap: var(--sp-200);
   padding: var(--sp-300);
@@ -2551,7 +2553,7 @@ html[lang="en"] [data-lang-block="uk"] {
 
 .blog-cover-mint {
   background-color: var(--stage-mint);
-  color: #0B3B2A;
+  color: #0D4A35;
 }
 
 .blog-cover-cyan {
@@ -2579,6 +2581,11 @@ html[lang="en"] [data-lang-block="uk"] {
   color: #6E163B;
 }
 
+.blog-cover-red {
+  background-color: var(--stage-red);
+  color: #7F1D1D;
+}
+
 .blog-featured-main .blog-cover {
   min-height: 290px;
   border-radius: var(--radius-2xl);
@@ -2592,7 +2599,7 @@ html[lang="en"] [data-lang-block="uk"] {
 }
 
 .blog-grid .blog-cover {
-  min-height: 204px;
+  min-height: 212px;
   border-radius: var(--radius-2xl);
   margin: var(--sp-200) var(--sp-200) 0;
 }
@@ -2635,36 +2642,52 @@ html[lang="en"] [data-lang-block="uk"] {
 .blog-cover-headline {
   font-weight: 700;
   letter-spacing: -0.025em;
-  line-height: 1.18;
-  max-width: 240px;
+  line-height: 1.22;
+  max-width: 100%;
 }
 
 .blog-featured-main .blog-cover-headline {
-  font-size: 1.5rem;
-  max-width: 280px;
+  font-size: 1.625rem;
+  max-width: 100%;
 }
 
 .blog-card-horizontal .blog-cover-headline {
-  font-size: 0.9375rem;
+  font-size: 1rem;
   line-height: 1.25;
+  max-width: 100%;
 }
 
 .blog-grid .blog-cover-headline {
-  font-size: 1.125rem;
-  max-width: 195px;
+  font-size: 1.25rem;
+  max-width: 100%;
 }
 
 .blog-cover-art {
   flex-shrink: 0;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  opacity: 0.92;
+  justify-content: flex-start;
+  opacity: 1;
+  transition: transform 300ms var(--ease-out-weighted);
+}
+
+.blog-card:hover .blog-cover-art {
+  transform: translateY(-2px) scale(1.04);
+}
+
+.blog-grid .blog-cover-art svg {
+  width: 54px;
+  height: 48px;
+}
+
+.blog-featured-main .blog-cover-art svg {
+  width: 70px;
+  height: 62px;
 }
 
 .blog-card-horizontal .blog-cover-art svg {
-  width: 56px;
-  height: 56px;
+  width: 44px;
+  height: 40px;
 }
 
 .blog-card-body {
@@ -2694,12 +2717,30 @@ html[lang="en"] [data-lang-block="uk"] {
 
 .blog-cat-tag::before {
   content: '';
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
   border-radius: var(--radius-full);
   background-color: var(--green-progress);
   flex-shrink: 0;
 }
+
+.blog-cat-budgeting { color: #0D4A35; }
+.blog-cat-budgeting::before { background-color: #10B981; }
+
+.blog-cat-stories { color: #70340A; }
+.blog-cat-stories::before { background-color: #EA580C; }
+
+.blog-cat-psychology { color: #3B1D70; }
+.blog-cat-psychology::before { background-color: #7C3AED; }
+
+.blog-cat-investing { color: #2A4506; }
+.blog-cat-investing::before { background-color: #65A30D; }
+
+.blog-cat-savings { color: #034B61; }
+.blog-cat-savings::before { background-color: #0284C7; }
+
+.blog-cat-debts { color: #7F1D1D; }
+.blog-cat-debts::before { background-color: #DC2626; }
 
 .blog-card-title {
   color: var(--text-dark);
@@ -2745,11 +2786,12 @@ html[lang="en"] [data-lang-block="uk"] {
 .blog-filter-btn {
   display: inline-flex;
   align-items: center;
+  gap: 7px;
   padding: 8px 16px;
   border-radius: var(--radius-full);
-  border: 1.5px solid rgba(13, 74, 53, 0.2);
+  border: 1.5px solid rgba(17, 24, 39, 0.14);
   background-color: var(--bg-primary);
-  color: #165B43;
+  color: var(--text-dark);
   font-family: var(--font-sans);
   font-size: 0.875rem;
   font-weight: 600;
@@ -2761,17 +2803,75 @@ html[lang="en"] [data-lang-block="uk"] {
               transform 250ms var(--ease-out-weighted);
 }
 
+.blog-filter-btn:not([data-blog-filter="all"])::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
 .blog-filter-btn:hover {
-  background-color: rgba(168, 242, 214, 0.4);
-  border-color: #0D4A35;
-  color: #0B3B2A;
+  background-color: var(--bg-surface);
+  border-color: rgba(17, 24, 39, 0.35);
   transform: translateY(-1px);
 }
 
-.blog-filter-btn.is-active {
-  background-color: #5CE6B5;
+.blog-filter-btn[data-blog-filter="all"].is-active {
+  background-color: var(--text-dark);
+  border-color: var(--text-dark);
+  color: #FFFFFF;
+}
+
+.blog-filter-btn[data-blog-filter="stories"]::before { background-color: #EA580C; }
+.blog-filter-btn[data-blog-filter="stories"]:hover,
+.blog-filter-btn[data-blog-filter="stories"].is-active {
+  background-color: var(--stage-peach);
+  border-color: #70340A;
+  color: #70340A;
+}
+
+.blog-filter-btn[data-blog-filter="investing"]::before { background-color: #65A30D; }
+.blog-filter-btn[data-blog-filter="investing"]:hover,
+.blog-filter-btn[data-blog-filter="investing"].is-active {
+  background-color: var(--stage-lime);
+  border-color: #2A4506;
+  color: #2A4506;
+}
+
+.blog-filter-btn[data-blog-filter="psychology"]::before { background-color: #7C3AED; }
+.blog-filter-btn[data-blog-filter="psychology"]:hover,
+.blog-filter-btn[data-blog-filter="psychology"].is-active {
+  background-color: var(--stage-lavender);
+  border-color: #3B1D70;
+  color: #3B1D70;
+}
+
+.blog-filter-btn[data-blog-filter="budgeting"]::before { background-color: #10B981; }
+.blog-filter-btn[data-blog-filter="budgeting"]:hover,
+.blog-filter-btn[data-blog-filter="budgeting"].is-active {
+  background-color: var(--stage-mint);
   border-color: #0D4A35;
-  color: #0B3B2A;
+  color: #0D4A35;
+}
+
+.blog-filter-btn[data-blog-filter="savings"]::before { background-color: #0284C7; }
+.blog-filter-btn[data-blog-filter="savings"]:hover,
+.blog-filter-btn[data-blog-filter="savings"].is-active {
+  background-color: var(--stage-cyan);
+  border-color: #034B61;
+  color: #034B61;
+}
+
+.blog-filter-btn[data-blog-filter="debts"]::before { background-color: #DC2626; }
+.blog-filter-btn[data-blog-filter="debts"]:hover,
+.blog-filter-btn[data-blog-filter="debts"].is-active {
+  background-color: var(--stage-red);
+  border-color: #7F1D1D;
+  color: #7F1D1D;
+}
+
+.blog-filter-btn.is-active {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
 }
 
@@ -3067,6 +3167,11 @@ html[lang="en"] [data-lang-block="uk"] {
 .article-callout.bg-pink {
   background-color: var(--stage-pink);
   color: #6E163B;
+}
+
+.article-callout.bg-red {
+  background-color: var(--stage-red);
+  color: #7F1D1D;
 }
 
 .article-formula {
