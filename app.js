@@ -106,6 +106,7 @@
       step3_tag1: 'Режим «Гість» без реєстрації',
       step3_tag2: 'Світла, темна й системна теми',
       step3_tag3: 'Наочний прогрес закриття боргу',
+      zoom_hint: 'Збільшити',
 
       tagline_full:
         'Коли точно знаєш свою безпечну суму на сьогодні — купуєш без почуття провини, а борги закриваєш швидше й спокійніше.',
@@ -446,6 +447,7 @@
       step3_tag1: 'Guest mode with no sign-up',
       step3_tag2: 'Light, Dark & System themes',
       step3_tag3: 'Visual debt payoff progress',
+      zoom_hint: 'Zoom in',
 
       tagline_full:
         'When you know your exact safe amount for today, you buy without guilt and pay off debts faster with peace of mind.',
@@ -1548,5 +1550,74 @@
     }
 
     renderBlogGrid(null);
+  }
+
+  /* 10. Image Zoom Lightbox (Device Mockups) */
+  const lightboxEl = document.getElementById('image-lightbox');
+  const zoomTriggers = document.querySelectorAll('[data-zoomable-image]');
+
+  if (lightboxEl && zoomTriggers.length > 0) {
+    const lightboxImg = lightboxEl.querySelector('[data-lightbox-img]');
+    const lightboxCaption = lightboxEl.querySelector('[data-lightbox-caption]');
+    const lightboxCloseBtn = lightboxEl.querySelector('.image-lightbox-close');
+    const lightboxCloseTargets = lightboxEl.querySelectorAll('[data-lightbox-close]');
+    let lastActiveTrigger = null;
+
+    const closeLightbox = () => {
+      if (!lightboxEl.classList.contains('is-open')) return;
+      lightboxEl.classList.remove('is-open');
+      lightboxEl.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (lastActiveTrigger && typeof lastActiveTrigger.focus === 'function') {
+        lastActiveTrigger.focus({ preventScroll: true });
+      }
+      lastActiveTrigger = null;
+    };
+
+    const openLightbox = (triggerEl) => {
+      const sourceImg = triggerEl.querySelector('img');
+      if (!sourceImg || !lightboxImg) return;
+
+      lastActiveTrigger = triggerEl;
+      lightboxImg.src = sourceImg.currentSrc || sourceImg.getAttribute('src') || '';
+      lightboxImg.alt = sourceImg.getAttribute('alt') || '';
+      if (lightboxCaption) {
+        lightboxCaption.textContent = lightboxImg.alt;
+      }
+
+      lightboxEl.classList.add('is-open');
+      lightboxEl.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+
+      if (lightboxCloseBtn) {
+        window.requestAnimationFrame(() => {
+          lightboxCloseBtn.focus({ preventScroll: true });
+        });
+      }
+    };
+
+    zoomTriggers.forEach((trigger) => {
+      trigger.addEventListener('click', (e) => {
+        e.preventDefault();
+        openLightbox(trigger);
+      });
+
+      trigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightbox(trigger);
+        }
+      });
+    });
+
+    lightboxCloseTargets.forEach((target) => {
+      target.addEventListener('click', closeLightbox);
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightboxEl.classList.contains('is-open')) {
+        closeLightbox();
+      }
+    });
   }
 })();
