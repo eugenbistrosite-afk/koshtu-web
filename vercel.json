@@ -1,12 +1,12 @@
 {
   "cleanUrls": true,
+  "trailingSlash": false,
   "rewrites": [
     { "source": "/about", "destination": "/about.html" },
     { "source": "/privacy", "destination": "/privacy.html" },
     { "source": "/terms", "destination": "/terms.html" },
     { "source": "/account-deletion", "destination": "/account-deletion.html" },
     { "source": "/blog", "destination": "/blog/index.html" },
-    { "source": "/blog/", "destination": "/blog/index.html" },
     { "source": "/blog/chomu-z-kartky-groshi-znykayut-shvydshe", "destination": "/blog/chomu-z-kartky-groshi-znykayut-shvydshe.html" },
     { "source": "/blog/kudy-investuvaty-pershi-100", "destination": "/blog/kudy-investuvaty-pershi-100.html" },
     { "source": "/blog/chervoni-praportsi-investytsiy", "destination": "/blog/chervoni-praportsi-investytsiy.html" },

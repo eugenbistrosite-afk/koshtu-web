@@ -179,7 +179,7 @@
         'Ви можете завантажити Koshtu та користуватися базовими функціями безкоштовно. Якщо в майбутньому ви оберете додаткові можливості за підпискою через App Store або Google Play, її можна буде легко скасувати в один дотик у налаштуваннях телефона.',
       faq7_q: 'Як видалити свій акаунт і всі дані, якщо я більше не користуюся додатком?',
       faq7_a:
-        'Ви можете стерти всі записи миттєво прямо в застосунку (Налаштування → «Видалити акаунт та дані») або залишити запит на сторінці <a href="account-deletion.html" style="text-decoration: underline;">Видалення акаунту</a>, якщо вже видалили застосунок зі смартфона.',
+        'Ви можете стерти всі записи миттєво прямо в застосунку (Налаштування → «Видалити акаунт та дані») або залишити запит на сторінці <a href="/account-deletion" style="text-decoration: underline;">Видалення акаунту</a>, якщо вже видалили застосунок зі смартфона.',
 
       cta_heading: 'Спробуй Koshtu безкоштовно — і витрачай зі спокійною душею',
       cta_desc:
@@ -282,7 +282,7 @@
       pp_s4_li1:
         'Відкрийте розділ <strong>Налаштування</strong> всередині застосунку Koshtu і натисніть <strong>«Видалити акаунт та дані»</strong> — усі записи зітруться миттєво.',
       pp_s4_li2:
-        'Якщо ви вже видалили застосунок із телефона, залиште запит на сторінці <a href="account-deletion.html" style="text-decoration: underline; color: var(--text-dark);">Видалення акаунту та даних</a> — ми видалимо залишки профілю протягом 48 годин.',
+        'Якщо ви вже видалили застосунок із телефона, залиште запит на сторінці <a href="/account-deletion" style="text-decoration: underline; color: var(--text-dark);">Видалення акаунту та даних</a> — ми видалимо залишки профілю протягом 48 годин.',
       pp_s5_title: "5. Маєте запитання? Ми на зв'язку",
       pp_s5_body:
         'Якщо у вас є запитання щодо приватності чи безпеки даних у Koshtu, напишіть нам напряму — ми радо відповімо:',
@@ -518,7 +518,7 @@
         'You can download Koshtu and use core features for free. If you ever choose optional Premium features via the App Store or Google Play, you can cancel anytime in one tap in your phone settings.',
       faq7_q: 'How can I delete my account and all data if I stop using the app?',
       faq7_a:
-        'You can wipe all records in one second inside the app (Settings → "Delete Account and Data") or submit a request on our <a href="account-deletion.html" style="text-decoration: underline;">Account Deletion</a> page if you already uninstalled the app.',
+        'You can wipe all records in one second inside the app (Settings → "Delete Account and Data") or submit a request on our <a href="/account-deletion" style="text-decoration: underline;">Account Deletion</a> page if you already uninstalled the app.',
 
       cta_heading: 'Try Koshtu for free and spend with peace of mind',
       cta_desc:
@@ -620,7 +620,7 @@
       pp_s4_li1:
         'Open <strong>Settings</strong> inside the Koshtu app and tap <strong>"Delete Account and Data"</strong>—all records are erased immediately.',
       pp_s4_li2:
-        'If you already deleted the app from your phone, submit a request on our <a href="account-deletion.html" style="text-decoration: underline; color: var(--text-dark);">Account & Data Deletion</a> page and we will remove any remaining profile data within 48 hours.',
+        'If you already deleted the app from your phone, submit a request on our <a href="/account-deletion" style="text-decoration: underline; color: var(--text-dark);">Account & Data Deletion</a> page and we will remove any remaining profile data within 48 hours.',
       pp_s5_title: '5. Have questions? We’re here to help',
       pp_s5_body:
         'If you have any questions about privacy or data security in Koshtu, email us directly—we’re happy to help:',
