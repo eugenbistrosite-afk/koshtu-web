@@ -200,16 +200,18 @@
       blog_eyebrow: 'Наш блог',
       blog_title: 'Статті та фінансові інсайти',
       blog_subtitle:
-        'Практичні розбори про психологію витрат, щоденний ліміт, економію, закриття боргів та перші кроки до інвестицій.',
+        'Практичні розбори про історії успіху, самоконтроль, психологію витрат, щоденний ліміт, економію, борги та перші інвестиції.',
       blog_featured_label: 'Обрана стаття',
       blog_all_heading: 'Усі статті',
       blog_filter_all: 'Усі',
+      blog_filter_stories: 'Історії успіху',
       blog_filter_finance: 'Фінанси',
       blog_filter_psychology: 'Психологія',
       blog_filter_budgeting: 'Бюджет',
       blog_filter_savings: 'Економія',
       blog_filter_investing: 'Інвестиції',
       blog_filter_debts: 'Борги',
+      blog_cat_stories: 'Історії успіху',
       blog_cat_finance: 'Фінанси',
       blog_cat_psychology: 'Психологія',
       blog_cat_budgeting: 'Бюджет',
@@ -537,16 +539,18 @@
       blog_eyebrow: 'Our blog',
       blog_title: 'Stories and financial insights',
       blog_subtitle:
-        'Practical guides on spending psychology, daily spending limits, saving, debt payoff, and getting ready to invest.',
+        'Practical guides on success stories, self-control, spending psychology, daily limits, saving, debt payoff, and getting started with investing.',
       blog_featured_label: 'Featured blog post',
       blog_all_heading: 'All articles',
       blog_filter_all: 'All',
+      blog_filter_stories: 'Success Stories',
       blog_filter_finance: 'Finance',
       blog_filter_psychology: 'Psychology',
       blog_filter_budgeting: 'Budgeting',
       blog_filter_savings: 'Savings',
       blog_filter_investing: 'Investing',
       blog_filter_debts: 'Debts',
+      blog_cat_stories: 'Success Stories',
       blog_cat_finance: 'Finance',
       blog_cat_psychology: 'Psychology',
       blog_cat_budgeting: 'Budgeting',
@@ -1471,8 +1475,8 @@
       });
 
       blogGridCards.forEach((card) => {
-        const cardCat = card.getAttribute('data-category');
-        const matches = target === 'all' || cardCat === target;
+        const cardCats = (card.getAttribute('data-category') || '').trim().split(/\s+/);
+        const matches = target === 'all' || cardCats.includes(target);
         card.classList.toggle('is-filtered-out', !matches);
         if (matches && card.classList.contains('reveal-on-scroll')) {
           card.classList.add('is-visible');
@@ -1488,7 +1492,7 @@
 
     try {
       const urlCategory = new URLSearchParams(window.location.search).get('category');
-      if (urlCategory && ['all', 'investing', 'psychology', 'budgeting', 'savings', 'debts'].includes(urlCategory)) {
+      if (urlCategory && ['all', 'stories', 'investing', 'psychology', 'budgeting', 'savings', 'debts'].includes(urlCategory)) {
         applyBlogFilter(urlCategory);
       }
     } catch (_) {

@@ -22,7 +22,11 @@
 
 ## Key Pages & Resources
 - [Home Page](https://www.koshtu.online/): Official landing page, live mobile app preview, interactive demo, and download links.
-- [Financial Blog](https://www.koshtu.online/blog): Bilingual guides on investing ($100 & DCA, broker checks), spending psychology, Atomic Habits, budgeting systems (50/30/20 & Kakeibo), daily spending limits, saving cushions, and debt payoff.
+- [Financial Blog](https://www.koshtu.online/blog): 13 bilingual guides on success stories from zero, self-control, Stealth Wealth, investing ($100 & DCA, crisis investing, broker checks), spending psychology, Atomic Habits, budgeting systems (50/30/20 & Kakeibo), daily spending limits, saving cushions, and debt payoff.
+- [Mohed Altrad: From Zero to $5.8B](https://www.koshtu.online/blog/istoriya-mokheda-altrada-z-nulya): Resilience, operating discipline, and controlling daily chaos when starting from zero.
+- [Ingvar Kamprad & IKEA Frugality](https://www.koshtu.online/blog/oshchadlyvist-inhvara-kamprada-ikea): Avoiding Lifestyle Creep and applying intentional frugality as a strategic edge.
+- [Hetty Green: Crisis Investing](https://www.koshtu.online/blog/uroky-hetti-hrin-koroleva-voll-strit): Liquidity reserves, contrarian investing, and the 24-hour spending pause during market panics.
+- [Stealth Wealth & Small Steps](https://www.koshtu.online/blog/tykhe-bahatstvo-kapital-u-nestabilni-chasy): Ronald Read’s $8M lesson, building a psychological reserve, and eliminating spreadsheet fatigue.
 - [First $100 & DCA](https://www.koshtu.online/blog/kudy-investuvaty-pershi-100): Rule of 72, Dollar-Cost Averaging, and evaluating P/E, P/B, and ETF Expense Ratio.
 - [Why Money Disappears Faster From Cards](https://www.koshtu.online/blog/chomu-z-kartky-groshi-znykayut-shvydshe): Deep dive into Pain of Paying, Spendception, and daily spending allowances.
 - [Daily Limit Rollover Modes](https://www.koshtu.online/blog/pravylo-shchodennoho-limitu): Snowball, Even Spread, and Hard Limit daily budget models.
