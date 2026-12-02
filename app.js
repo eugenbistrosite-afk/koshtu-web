@@ -221,6 +221,7 @@
       blog_back_link: 'Усі статті блогу',
       blog_toc_title: 'Зміст статті',
       blog_read_next: 'Читайте також',
+      blog_load_more: 'Побачити ще статті',
       blog_author_role: 'Автор Koshtu',
       blog_sidebar_title: 'Знай свій ліміт на сьогодні',
       blog_sidebar_desc:
@@ -560,6 +561,7 @@
       blog_back_link: 'All blog articles',
       blog_toc_title: 'On this page',
       blog_read_next: 'Read next',
+      blog_load_more: 'Load more articles',
       blog_author_role: 'Creator of Koshtu',
       blog_sidebar_title: 'Know your safe limit today',
       blog_sidebar_desc:
@@ -1460,43 +1462,91 @@
     });
   }
 
-  /* 9. Blog Category Filter (Hub Page) */
+  /* 9. Blog Category Filter & Pagination (Hub Page) */
   const blogFilterButtons = document.querySelectorAll('[data-blog-filter]');
-  const blogGridCards = document.querySelectorAll('[data-blog-grid] [data-category]');
+  const blogGridCards = Array.from(document.querySelectorAll('[data-blog-grid] [data-category]'));
+  const blogLoadMoreWrap = document.querySelector('[data-blog-load-more-wrap]');
+  const blogLoadMoreBtn = document.querySelector('[data-blog-load-more]');
 
   if (blogFilterButtons.length > 0 && blogGridCards.length > 0) {
-    const applyBlogFilter = (category) => {
-      const target = category || 'all';
+    const PAGE_SIZE = 6;
+    let currentCategory = 'all';
+    let visibleLimit = PAGE_SIZE;
 
+    const renderBlogGrid = (scrollToIndex = null) => {
       blogFilterButtons.forEach((btn) => {
-        const isActive = btn.getAttribute('data-blog-filter') === target;
+        const isActive = btn.getAttribute('data-blog-filter') === currentCategory;
         btn.classList.toggle('is-active', isActive);
         btn.setAttribute('aria-pressed', String(isActive));
       });
 
+      const matchingCards = [];
       blogGridCards.forEach((card) => {
         const cardCats = (card.getAttribute('data-category') || '').trim().split(/\s+/);
-        const matches = target === 'all' || cardCats.includes(target);
+        const matches = currentCategory === 'all' || cardCats.includes(currentCategory);
         card.classList.toggle('is-filtered-out', !matches);
-        if (matches && card.classList.contains('reveal-on-scroll')) {
-          card.classList.add('is-visible');
+        card.classList.remove('is-just-revealed');
+        if (matches) {
+          matchingCards.push(card);
+        } else {
+          card.classList.remove('is-paginated-hidden');
         }
       });
+
+      matchingCards.forEach((card, idx) => {
+        const isWithinLimit = idx < visibleLimit;
+        card.classList.toggle('is-paginated-hidden', !isWithinLimit);
+        if (isWithinLimit) {
+          if (card.classList.contains('reveal-on-scroll')) {
+            card.classList.add('is-visible');
+          }
+          if (scrollToIndex !== null && idx >= scrollToIndex) {
+            card.classList.add('is-just-revealed');
+          }
+        }
+      });
+
+      if (blogLoadMoreWrap) {
+        blogLoadMoreWrap.classList.toggle('is-hidden', matchingCards.length <= visibleLimit);
+      }
+
+      if (scrollToIndex !== null && matchingCards[scrollToIndex]) {
+        const targetCard = matchingCards[scrollToIndex];
+        window.requestAnimationFrame(() => {
+          const rect = targetCard.getBoundingClientRect();
+          window.scrollTo({
+            top: Math.max(0, rect.top + window.scrollY - 108),
+            behavior: prefersReducedMotion ? 'auto' : 'smooth',
+          });
+        });
+      }
     };
 
     blogFilterButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
-        applyBlogFilter(btn.getAttribute('data-blog-filter'));
+        currentCategory = btn.getAttribute('data-blog-filter') || 'all';
+        visibleLimit = PAGE_SIZE;
+        renderBlogGrid(null);
       });
     });
+
+    if (blogLoadMoreBtn) {
+      blogLoadMoreBtn.addEventListener('click', () => {
+        const prevLimit = visibleLimit;
+        visibleLimit += PAGE_SIZE;
+        renderBlogGrid(prevLimit);
+      });
+    }
 
     try {
       const urlCategory = new URLSearchParams(window.location.search).get('category');
       if (urlCategory && ['all', 'stories', 'investing', 'psychology', 'budgeting', 'savings', 'debts'].includes(urlCategory)) {
-        applyBlogFilter(urlCategory);
+        currentCategory = urlCategory;
       }
     } catch (_) {
       /* ignore URL parsing errors */
     }
+
+    renderBlogGrid(null);
   }
 })();

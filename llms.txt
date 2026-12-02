@@ -22,7 +22,8 @@
 
 ## Key Pages & Resources
 - [Home Page](https://www.koshtu.online/): Official landing page, live mobile app preview, interactive demo, and download links.
-- [Financial Blog](https://www.koshtu.online/blog): 13 bilingual guides on success stories from zero, self-control, Stealth Wealth, investing ($100 & DCA, crisis investing, broker checks), spending psychology, Atomic Habits, budgeting systems (50/30/20 & Kakeibo), daily spending limits, saving cushions, and debt payoff.
+- [Financial Blog](https://www.koshtu.online/blog): 14 bilingual guides on daily limit formulas, success stories from zero, self-control, Stealth Wealth, investing ($100 & DCA, crisis investing, broker checks), spending psychology, Atomic Habits, budgeting systems (50/30/20 & Kakeibo), saving cushions, and debt payoff.
+- [How to Calculate Daily Spending Automatically](https://www.koshtu.online/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den): Exact daily budget formula, comparison of Google Sheets, SpendlyAI/Tuvvy, and offline-first Koshtu, plus Snowball and Even Spread modes.
 - [Mohed Altrad: From Zero to $5.8B](https://www.koshtu.online/blog/istoriya-mokheda-altrada-z-nulya): Resilience, operating discipline, and controlling daily chaos when starting from zero.
 - [Ingvar Kamprad & IKEA Frugality](https://www.koshtu.online/blog/oshchadlyvist-inhvara-kamprada-ikea): Avoiding Lifestyle Creep and applying intentional frugality as a strategic edge.
 - [Hetty Green: Crisis Investing](https://www.koshtu.online/blog/uroky-hetti-hrin-koroleva-voll-strit): Liquidity reserves, contrarian investing, and the 24-hour spending pause during market panics.

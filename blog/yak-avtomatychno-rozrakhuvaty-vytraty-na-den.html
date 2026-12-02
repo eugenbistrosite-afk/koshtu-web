@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Як автоматично розрахувати витрати на день | Блог Koshtu</title>
+  <meta name="description" content="Формула щоденного ліміту витрат, порівняння Google Таблиць, SpendlyAI, Tuvvy та Koshtu: як автоматично рахувати безпечну суму на день." />
+  <meta name="author" content="Eugen Kovalchuk" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <link rel="canonical" href="https://www.koshtu.online/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.koshtu.online/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den" />
+  <meta property="og:site_name" content="Koshtu.app" />
+  <meta property="og:title" content="Як автоматично розрахувати витрати на день: формули, методи та топ інструментів" />
+  <meta property="og:description" content="Формула безпечного ліміту на день, 3 способи автоматизації (Google Таблиці, SpendlyAI, Koshtu), порівняльна таблиця та моделі перерахунку залишку." />
+  <meta property="og:image" content="https://www.koshtu.online/assets/hero-mockup.jpg" />
+
+  <link rel="icon" type="image/png" href="/assets/app-icon.png" />
+  <link rel="apple-touch-icon" href="/assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=20261202a" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Як автоматично розрахувати витрати на день: формули, методи та топ інструментів",
+    "description": "Формула щоденного ліміту витрат, порівняння Google Таблиць, SpendlyAI, Tuvvy та Koshtu: як автоматично рахувати безпечну суму на день.",
+    "datePublished": "2026-12-02",
+    "inLanguage": ["uk", "en"],
+    "author": { "@type": "Person", "name": "Eugen Kovalchuk", "url": "https://www.eugenkovalchuk.online" },
+    "mainEntityOfPage": "https://www.koshtu.online/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den"
+  }
+  </script>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6B2R3BJ0L1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6B2R3BJ0L1');
+  </script>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</head>
+<body data-title-uk="Як автоматично розрахувати витрати на день | Блог Koshtu" data-title-en="How to Automatically Calculate Daily Spending Limits | Koshtu Blog">
+  <a href="#main-content" class="skip-link button-sm" data-i18n="skip_link">Перейти до основного вмісту</a>
+
+  <header class="nav-wrapper">
+    <nav class="floating-nav" aria-label="Головна навігація">
+      <a href="/" class="brand-link">
+        <span class="brand-mark" aria-hidden="true"><img src="/assets/app-icon.png" alt="" width="34" height="34" class="brand-icon-img" /></span>
+        <span class="title-3">Koshtu.app</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/#live-sandbox" class="nav-link title-4" data-i18n="nav_calc">Калькулятор</a></li>
+        <li><a href="/#user-journey" class="nav-link title-4" data-i18n="nav_how">Як працює</a></li>
+        <li><a href="/#benefits" class="nav-link title-4" data-i18n="nav_benefits">Переваги</a></li>
+        <li><a href="/#faq" class="nav-link title-4" data-i18n="nav_faq">Питання</a></li>
+        <li><a href="/blog" class="nav-link title-4" aria-current="page" data-i18n="nav_blog">Блог</a></li>
+        <li class="nav-dropdown-item" data-nav-dropdown>
+          <a href="/about" class="nav-link nav-dropdown-trigger title-4" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_info">Про проєкт</span>
+            <svg class="nav-chevron" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 6 8 10 12 6"></polyline></svg>
+          </a>
+          <div class="nav-mega-menu" role="menu" aria-label="Про проєкт">
+            <div class="nav-mega-grid">
+              <a href="/about" class="nav-mega-card" role="menuitem"><div class="nav-mega-thumb bg-mint"><img src="/assets/eugen-kovalchuk.jpg" alt="" class="nav-mega-avatar" width="56" height="56" /></div><div class="nav-mega-title" data-i18n="footer_about">Про розробника</div><ul class="nav-mega-list"><li><span data-i18n="mega_about_1">Євген Ковальчук</span> <span class="nav-mega-pill" data-i18n="mega_badge_author">Автор</span></li><li data-i18n="mega_about_2">Філософія та принципи</li><li data-i18n="mega_about_3">Портфоліо та LinkedIn</li></ul></a>
+              <a href="/terms" class="nav-mega-card" role="menuitem"><div class="nav-mega-thumb bg-cyan"><span class="nav-mega-icon-badge" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#034B61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></span></div><div class="nav-mega-title" data-i18n="legal_nav_terms">Умови та підтримка</div><ul class="nav-mega-list"><li data-i18n="mega_terms_1">Правила користування</li><li data-i18n="mega_terms_2">Підписки App Store / Play</li><li><span data-i18n="mega_terms_3">Форма підтримки</span> <span class="nav-mega-pill">24h</span></li></ul></a>
+              <a href="/privacy" class="nav-mega-card" role="menuitem"><div class="nav-mega-thumb bg-lavender"><span class="nav-mega-icon-badge" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3B1D70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span></div><div class="nav-mega-title" data-i18n="legal_nav_privacy">Конфіденційність</div><ul class="nav-mega-list"><li><span data-i18n="mega_priv_1">Локально на смартфоні</span> <span class="nav-mega-pill">100%</span></li><li data-i18n="mega_priv_2">Без доступу до банків</li><li data-i18n="mega_priv_3">Без реклами і трекерів</li></ul></a>
+              <a href="/account-deletion" class="nav-mega-card" role="menuitem"><div class="nav-mega-thumb bg-peach"><span class="nav-mega-icon-badge" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#70340A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></span></div><div class="nav-mega-title" data-i18n="legal_nav_deletion">Видалення даних</div><ul class="nav-mega-list"><li><span data-i18n="mega_del_1">У додатку за 1 дотик</span> <span class="nav-mega-pill" data-i18n="mega_badge_fast">5 сек</span></li><li data-i18n="mega_del_2">Запит через веб-форму</li><li data-i18n="mega_del_3">Повне стирання записів</li></ul></a>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="lang-circle-btn" data-lang-toggle data-lang-switch="en" data-current-lang="uk" aria-label="Switch to English" title="Switch to English"><span class="lang-label lang-label-en">EN</span><span class="lang-label lang-label-ua">UA</span></button>
+        <a href="https://play.google.com/store/apps/details?id=online.koshtu.app" target="_blank" rel="noopener noreferrer" class="btn btn-nav-illustrative button-sm nav-cta-desktop" data-i18n="nav_cta">Спробувати</a>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Відкрити меню навігації"><span class="menu-toggle-bar"></span><span class="menu-toggle-bar"></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" data-mobile-menu aria-hidden="true">
+    <ul class="mobile-menu-list">
+      <li class="mobile-menu-item"><a href="/" class="heading-4" data-i18n="legal_nav_home">На головну</a></li>
+      <li class="mobile-menu-item"><a href="/blog" class="heading-4" data-i18n="nav_blog">Блог</a></li>
+      <li class="mobile-menu-item"><span class="caption-3 text-secondary" style="display: block; margin-bottom: 6px;" data-i18n="nav_info">Про проєкт</span><div class="mobile-sublinks"><a href="/about" class="mobile-sublink-card" data-i18n="footer_about">Про розробника</a><a href="/terms" class="mobile-sublink-card" data-i18n="legal_nav_terms">Умови та підтримка</a><a href="/privacy" class="mobile-sublink-card" data-i18n="legal_nav_privacy">Конфіденційність</a><a href="/account-deletion" class="mobile-sublink-card" data-i18n="legal_nav_deletion">Видалення даних</a></div></li>
+    </ul>
+    <div class="mobile-menu-cta"><a href="/blog" class="btn btn-primary button-md" style="width: 100%;" data-i18n="blog_back_link">Усі статті блогу</a></div>
+  </div>
+
+  <main id="main-content">
+    <header class="article-header">
+      <div class="container">
+        <a href="/blog" class="article-back-link"><span aria-hidden="true">←</span><span data-i18n="blog_back_link">Усі статті блогу</span></a>
+
+        <div class="article-meta-bar reveal-on-scroll">
+          <span class="blog-cat-tag" data-i18n="blog_cat_budgeting">Бюджет</span>
+          <span class="caption-1 text-secondary mono-num" data-text-uk="2 грудня 2026 · 5 хв читання" data-text-en="December 2, 2026 · 5 min read">2 грудня 2026 · 5 хв читання</span>
+        </div>
+
+        <h1 class="heading-1 article-title reveal-on-scroll" data-scroll-compose data-text-uk="Як автоматично розрахувати витрати на день: формули, методи та топ інструментів" data-text-en="How to Automatically Calculate Daily Spending Limits: Formulas, Methods, and Top Tools">
+          Як автоматично розрахувати витрати на день: формули, методи та топ інструментів
+        </h1>
+
+        <p class="title-2 article-subtitle reveal-on-scroll" style="--reveal-delay: 80ms" data-text-uk="Базова формула денного бюджету, огляд 3 способів автоматизації (Google Таблиці, хмарні AI-трекери та офлайн-застосунок Koshtu), порівняльна таблиця та моделі перерахунку." data-text-en="The exact daily allowance formula, 3 ways to automate it (Google Sheets, cloud AI trackers, and offline-first Koshtu), a side-by-side comparison, and rollover modes.">
+          Базова формула денного бюджету, огляд 3 способів автоматизації (Google Таблиці, хмарні AI-трекери та офлайн-застосунок Koshtu), порівняльна таблиця та моделі перерахунку.
+        </p>
+
+        <div class="article-author-row reveal-on-scroll" style="--reveal-delay: 120ms">
+          <img src="/assets/eugen-kovalchuk.jpg" alt="Eugen Kovalchuk" width="40" height="40" class="article-author-avatar" />
+          <div>
+            <div class="body-4" data-text-uk="Євген Ковальчук" data-text-en="Eugen Kovalchuk">Євген Ковальчук</div>
+            <div class="caption-4 text-secondary" data-i18n="blog_author_role">Автор Koshtu</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="article-hero-cover blog-cover-mint reveal-on-scroll" data-scale-stage>
+        <div>
+          <div class="blog-cover-brand" style="margin-bottom: 16px;">
+            <img src="/assets/app-icon.png" alt="" width="22" height="22" />
+            <span>Koshtu · <span data-i18n="blog_cat_budgeting">Бюджет</span></span>
+          </div>
+          <div class="heading-3" style="max-width: 540px;" data-text-uk="Формула щоденного ліміту та 3 способи автоматичного перерахунку" data-text-en="Daily allowance formula & 3 ways to automate recalculation">
+            Формула щоденного ліміту та 3 способи автоматичного перерахунку
+          </div>
+        </div>
+
+        <span class="blog-cover-icon-box is-lg" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 256 256" fill="currentColor">
+            <path d="M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32L206,60.25a8,8,0,0,1-11.31-11.31l10-10a88,88,0,1,0,22.12,51.23,8,8,0,0,1,15.06-5.21ZM128,72a56,56,0,1,0,56,56,55.58,55.58,0,0,0-9.06-30.52l-23.81,23.81a24,24,0,1,1-11.31-11.31l23.81-23.81A55.58,55.58,0,0,0,128,72Z"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="article-layout">
+        <article class="article-prose">
+          <div data-lang-block="uk" class="article-prose">
+            <h2 id="daily-formula">1. Швидка відповідь: формула щоденного ліміту</h2>
+            <p>
+              Щоб автоматично розрахувати безпечну суму витрат на день, використовується базова формула:
+            </p>
+            <div class="article-formula">
+              Денний ліміт = (Дохід − [Обов’язкові платежі + Заощадження]) / Кількість днів у місяці
+            </div>
+            <p>
+              Якщо ваш вільний залишок після оплати оренди, комунальних послуг та відкладання у фінансову подушку становить <span class="mono-num">15 000 грн</span>, а в місяці <span class="mono-num">30 днів</span>, ваш базовий ліміт — <span class="mono-num">500 грн</span> на день.
+            </p>
+            <p>
+              Проте рахувати це вручну щовечора незручно: життя не буває лінійним. Один незапланований похід до лікаря або покупка продуктів на тиждень вперед ламає статичну математику. Саме тому для динамічного перерахунку використовують автоматизовані рішення.
+            </p>
+
+            <h2 id="automation-methods">2. 3 способи автоматизації: від таблиць до AI-застосунків</h2>
+
+            <h3>1. Google Таблиці (Напівавтоматичний метод)</h3>
+            <p>
+              Користувач налаштовує формулу на зразок <code>=(Залишок коштів)/(Сьогоднішня дата до кінця місяця)</code>.
+            </p>
+            <ul>
+              <li><strong>Переваги:</strong> Безкоштовно, гнучкість налаштувань, повна кастомізація.</li>
+              <li><strong>Недоліки:</strong> Потребує щоденного ручного введення за комп’ютером, таблиці незручні на ходу біля каси, відсутність оновлення ліміту в режимі реального часу.</li>
+            </ul>
+
+            <h3>2. Закордонні хмарні AI-трекери (SpendlyAI, Tuvvy тощо)</h3>
+            <p>
+              Сучасні англомовні платформи пропонують підключення банківських карток через Open Banking та автокатегоризацію за допомогою алгоритмів машинного навчання.
+            </p>
+            <ul>
+              <li><strong>Переваги:</strong> Автоматичне підтягування транзакцій з банків, прогноз витрат.</li>
+              <li><strong>Недоліки:</strong> Орієнтовані на ринки США та ЄС (відсутня або нестабільна інтеграція з банками України); вимагають платної підписки (<span class="mono-num">$5–$12/міс</span>); передають персональні фінансові транзакції на сторонні хмарні сервери.</li>
+            </ul>
+
+            <h3>3. Автономні локальні застосунки з динамічним лімітом (Koshtu)</h3>
+            <p>
+              Український мобільний застосунок, сфокусований на концепції однієї цифри на день без перевантаження складними категоріями.
+            </p>
+            <ul>
+              <li><strong>Як працює автоматизація:</strong> Ви задаєте місячний бюджет, а алгоритм щоранку оновлює доступну суму. Заощаджений залишок або переноситься у віртуальну скарбничку («Снігова куля»), або плавно підіймає ліміт до кінця місяця («Плавний розподіл»).</li>
+              <li><strong>100% Privacy-First:</strong> Жодних банківських авторизацій, реєстрацій, відстеження чи передачі на сервери. Усі дані шифруються та зберігаються суто на пристрої користувача.</li>
+            </ul>
+
+            <h2 id="comparison-table">3. Порівняльна таблиця інструментів для розрахунку щоденного ліміту</h2>
+            <div class="article-table-wrap">
+              <table class="article-table">
+                <thead>
+                  <tr>
+                    <th>Критерій</th>
+                    <th>Google Таблиці</th>
+                    <th>SpendlyAI / Tuvvy</th>
+                    <th>Koshtu (Україна)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Автоматичний перерахунок</strong></td>
+                    <td>Лише через формули вручну</td>
+                    <td>Так (хмарні алгоритми)</td>
+                    <td>Так (динамічні моделі)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Швидкість фіксації</strong></td>
+                    <td>1–2 хвилини</td>
+                    <td>Авто (із затримкою банку)</td>
+                    <td>2 секунди (в один дотик)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Приватність даних</strong></td>
+                    <td>Хмара Google / MS</td>
+                    <td>Сервери третіх осіб, доступ до банку</td>
+                    <td>100% офлайн (локально)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Підтримка гривні (UAH)</strong></td>
+                    <td>Ручне налаштування</td>
+                    <td>Обмежена / валюта USD/EUR</td>
+                    <td>Повна нативна підтримка</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Вартість</strong></td>
+                    <td>Безкоштовно</td>
+                    <td>Підписка $5–$12/місяць</td>
+                    <td>Повністю безкоштовно</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 id="dynamic-models">4. Як працює динамічний перерахунок у Koshtu: 2 моделі на вибір</h2>
+            <ul>
+              <li><strong>Модель «Снігова куля» (Збереження капіталу):</strong> Зекономлені за день кошти автоматично відправляються у віртуальну скарбничку капіталу. Вони не «спалюються» на наступний день, формуючи звичку жити за базовим рівнем та примножувати надлишок.</li>
+              <li><strong>Модель «Плавний розподіл» (Гнучкий баланс):</strong> Якщо ви заощадили <span class="mono-num">300 грн</span>, ця сума рівномірно ділиться на всі дні, що залишилися до кінця місяця, плавно підіймаючи щоденний комфорт. Якщо ж перевитратили — ліміт на майбутні дні м’яко зменшується, захищаючи бюджет від виходу в мінус.</li>
+            </ul>
+
+            <h2 id="faq">5. Часті запитання (FAQ)</h2>
+            <p><strong>Чому розрахунок на день ефективніший за місячний бюджет на 30 категорій?</strong><br />
+              Людський мозок погано сприймає великі абстрактні суми на 30 днів наперед. Коли людина бачить залишок <span class="mono-num">20 000 грн</span> на місяць, виникає когнітивна ілюзія багатства (Spendception), що веде до імпульсивних перевитрат у перші 10 днів. Одна чітка цифра на день створює миттєву та психологічно легку межу тут і зараз.
+            </p>
+            <p><strong>Чи безпечно вводити фінансові дані в застосунки?</strong><br />
+              У випадку хмарних сервісів ваші чеки, залишки та історія транзакцій передаються на зовнішні сервери розробників. Застосунок Koshtu побудований за принципом автономності: він не потребує реєстрації, не має хмарних серверів і не підключається до банківських акаунтів, тому витік персональних фінансових даних є технічно неможливим.
+            </p>
+            <p><strong>Де завантажити інструмент для автоматичного розрахунку?</strong><br />
+              Застосунок Koshtu доступний безкоштовно у Google Play Store для користувачів Android.
+            </p>
+
+            <div class="article-callout bg-mint">
+              <h3>Практичний старт із Koshtu</h3>
+              <p>
+                Встановіть місячний бюджет один раз — і застосунок розрахує вашу денну норму за 2 секунди. Без стресу, без реклами, без передачі банківських даних.
+              </p>
+              <div>
+                <a href="https://play.google.com/store/apps/details?id=online.koshtu.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary button-md">
+                  Завантажити Koshtu в Google Play →
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div data-lang-block="en" class="article-prose">
+            <h2 id="daily-formula-en">1. Quick Answer: The Daily Spending Limit Formula</h2>
+            <p>
+              To automatically calculate how much you can safely spend per day, start with one core formula:
+            </p>
+            <div class="article-formula">
+              Daily Limit = (Income − [Fixed Bills + Savings]) / Days in the Month
+            </div>
+            <p>
+              If your free balance after rent, utilities, and setting aside your emergency savings equals <span class="mono-num">15,000 UAH</span> across a <span class="mono-num">30-day</span> month, your baseline allowance is <span class="mono-num">500 UAH</span> per day.
+            </p>
+            <p>
+              Still, recalculating by hand every evening rarely survives real life—one doctor visit or a weekly grocery run breaks static math. That is why dynamic recalculation tools exist.
+            </p>
+
+            <h2 id="automation-methods-en">2. Three Ways to Automate: From Spreadsheets to Local Apps</h2>
+
+            <h3>1. Google Sheets (Semi-Automated Method)</h3>
+            <p>
+              You build a dynamic formula such as <code>=(Remaining Funds)/(Days Remaining This Month)</code>.
+            </p>
+            <ul>
+              <li><strong>Pros:</strong> Free, endlessly customizable formulas.</li>
+              <li><strong>Cons:</strong> Requires daily manual laptop entry, awkward to update at checkout, and no real-time mobile limit recalculation.</li>
+            </ul>
+
+            <h3>2. Cloud AI Bank Trackers (SpendlyAI, Tuvvy, etc.)</h3>
+            <p>
+              English-language cloud apps connect bank cards via Open Banking and use machine learning for auto-categorization.
+            </p>
+            <ul>
+              <li><strong>Pros:</strong> Automatic bank feeds and cash-flow forecasts.</li>
+              <li><strong>Cons:</strong> Built mainly for US/EU banks (limited or unstable Ukrainian bank support), charge <span class="mono-num">$5–$12/month</span> subscriptions, and store your transaction history on external cloud servers.</li>
+            </ul>
+
+            <h3>3. Offline-First Dynamic Limit Apps (Koshtu)</h3>
+            <p>
+              A minimalist Ukrainian mobile app built around one clear daily number without overwhelming category trees.
+            </p>
+            <ul>
+              <li><strong>How automation works:</strong> Enter your monthly budget once, and Koshtu refreshes today’s allowance every morning. Any unspent cash flows into a virtual capital jar (“Snowball”) or gently boosts every remaining day (“Even Spread”).</li>
+              <li><strong>100% Privacy-First:</strong> Zero bank logins, sign-ups, ad trackers, or cloud servers. Every record stays stored solely on your smartphone.</li>
+            </ul>
+
+            <h2 id="comparison-table-en">3. Comparison of Daily Limit Tools</h2>
+            <div class="article-table-wrap">
+              <table class="article-table">
+                <thead>
+                  <tr>
+                    <th>Criteria</th>
+                    <th>Google Sheets</th>
+                    <th>SpendlyAI / Tuvvy</th>
+                    <th>Koshtu (Ukraine)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Automatic recalculation</strong></td>
+                    <td>Manual custom formulas only</td>
+                    <td>Yes (cloud algorithms)</td>
+                    <td>Yes (dynamic rollover models)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Logging speed</strong></td>
+                    <td>1–2 minutes</td>
+                    <td>Auto (with bank sync lag)</td>
+                    <td>2 seconds (instant keypad)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Data privacy</strong></td>
+                    <td>Google / MS cloud</td>
+                    <td>Third-party servers &amp; bank access</td>
+                    <td>100% offline (on-device)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>UAH support</strong></td>
+                    <td>Manual setup</td>
+                    <td>Limited / USD &amp; EUR focused</td>
+                    <td>Full native UAH, USD, EUR, PLN, GBP</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Price</strong></td>
+                    <td>Free</td>
+                    <td>$5–$12/month subscription</td>
+                    <td>Free core app</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2 id="dynamic-models-en">4. Dynamic Recalculation in Koshtu: 2 Models to Choose From</h2>
+            <ul>
+              <li><strong>Snowball Mode (Capital Builder):</strong> Money saved today moves automatically into a virtual savings stash instead of inflating tomorrow’s budget—building the habit of living steadily and keeping surpluses intact.</li>
+              <li><strong>Even Spread Mode (Flexible Balance):</strong> Save <span class="mono-num">300 UAH</span> today and it spreads smoothly across the remaining days of the month; overspend once and the drop cushions softly across future days so you never hit zero abruptly.</li>
+            </ul>
+
+            <h2 id="faq-en">5. Frequently Asked Questions (FAQ)</h2>
+            <p><strong>Why does a daily allowance work better than a 30-category monthly budget?</strong><br />
+              Our brains struggle to pace large 30-day balances. Seeing <span class="mono-num">20,000 UAH</span> left triggers a wealth illusion (Spendception), driving overspending in the first 10 days. One crisp daily figure creates an effortless, calm boundary right now.
+            </p>
+            <p><strong>Is it safe to enter financial records into budgeting apps?</strong><br />
+              Cloud trackers upload receipts, balances, and transaction histories to external servers. Koshtu is architected for total autonomy—requiring no account, no cloud database, and no bank API credentials, making server-side leaks technically impossible.
+            </p>
+            <p><strong>Where can I download Koshtu?</strong><br />
+              Koshtu is available free on Google Play Store for Android, with the iOS release coming soon.
+            </p>
+
+            <div class="article-callout bg-mint">
+              <h3>Get Started With Koshtu</h3>
+              <p>
+                Set your monthly budget once—and Koshtu computes your safe daily allowance in 2 seconds. Zero stress, zero ads, and zero bank credentials shared.
+              </p>
+              <div>
+                <a href="https://play.google.com/store/apps/details?id=online.koshtu.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary button-md">
+                  Get Koshtu on Google Play →
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <aside class="article-sidebar">
+          <nav class="article-toc" aria-label="Зміст статті">
+            <div class="caption-3" data-i18n="blog_toc_title">Зміст статті</div>
+            <ul class="article-toc-list" data-lang-block="uk">
+              <li><a href="#daily-formula" class="article-toc-link">1. Формула щоденного ліміту</a></li>
+              <li><a href="#automation-methods" class="article-toc-link">2. 3 способи автоматизації</a></li>
+              <li><a href="#comparison-table" class="article-toc-link">3. Порівняльна таблиця</a></li>
+              <li><a href="#dynamic-models" class="article-toc-link">4. 2 моделі перерахунку</a></li>
+              <li><a href="#faq" class="article-toc-link">5. Часті запитання (FAQ)</a></li>
+            </ul>
+            <ul class="article-toc-list" data-lang-block="en">
+              <li><a href="#daily-formula-en" class="article-toc-link">1. The daily limit formula</a></li>
+              <li><a href="#automation-methods-en" class="article-toc-link">2. 3 automation methods</a></li>
+              <li><a href="#comparison-table-en" class="article-toc-link">3. Tool comparison table</a></li>
+              <li><a href="#dynamic-models-en" class="article-toc-link">4. 2 dynamic rollover modes</a></li>
+              <li><a href="#faq-en" class="article-toc-link">5. FAQ</a></li>
+            </ul>
+          </nav>
+
+          <div class="article-promo-card">
+            <div class="article-promo-head">
+              <img src="/assets/app-icon.png" alt="Koshtu" width="40" height="40" />
+              <div><div class="title-4">Koshtu.app</div><div class="caption-4">Android · iOS Soon</div></div>
+            </div>
+            <h3 class="heading-6" data-i18n="blog_sidebar_title">Знай свій ліміт на сьогодні</h3>
+            <p class="body-4" data-i18n="blog_sidebar_desc">100% локальний трекер щоденних витрат і боргів без прив’язки банківських карток.</p>
+            <a href="https://play.google.com/store/apps/details?id=online.koshtu.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary button-sm" data-i18n="blog_sidebar_btn">Завантажити в Google Play</a>
+          </div>
+        </aside>
+      </div>
+
+      <section class="article-related">
+        <h2 class="heading-3" style="margin-bottom: var(--sp-300);" data-i18n="blog_read_next">Читайте також</h2>
+        <div class="blog-grid">
+          <a href="/blog/pravylo-shchodennoho-limitu" class="blog-card reveal-on-scroll" style="--reveal-delay: 0ms">
+            <div class="blog-cover blog-cover-cyan">
+              <div class="blog-cover-top">
+                <span class="blog-cover-brand"><img src="/assets/app-icon.png" alt="" width="20" height="20" /><span>Koshtu</span></span>
+                <span class="blog-cover-icon-box" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32L206,60.25a8,8,0,0,1-11.31-11.31l10-10a88,88,0,1,0,22.12,51.23,8,8,0,0,1,15.06-5.21ZM128,72a56,56,0,1,0,56,56,55.58,55.58,0,0,0-9.06-30.52l-23.81,23.81a24,24,0,1,1-11.31-11.31l23.81-23.81A55.58,55.58,0,0,0,128,72Z"/></svg></span>
+              </div>
+              <div class="blog-cover-main"><div class="blog-cover-headline" data-text-uk="3 сценарії залишку бюджету" data-text-en="3 rollover budget strategies">3 сценарії залишку бюджету</div></div>
+            </div>
+            <div class="blog-card-body">
+              <span class="blog-cat-tag" data-i18n="blog_cat_budgeting">Бюджет</span>
+              <h3 class="heading-6 blog-card-title" data-text-uk="Щоденний ліміт замість жорстких рамок: 3 сценарії для залишку" data-text-en="Daily Limit Instead of Rigid Rules: 3 Ways to Handle Unspent Cash">Щоденний ліміт замість жорстких рамок: 3 сценарії для залишку</h3>
+              <div class="blog-card-meta" data-text-uk="28 лис 2026 · 5 хв читання" data-text-en="Nov 28, 2026 · 5 min read">28 лис 2026 · 5 хв читання</div>
+            </div>
+          </a>
+
+          <a href="/blog/chomu-z-kartky-groshi-znykayut-shvydshe" class="blog-card reveal-on-scroll" style="--reveal-delay: 80ms">
+            <div class="blog-cover blog-cover-lavender">
+              <div class="blog-cover-top">
+                <span class="blog-cover-brand"><img src="/assets/app-icon.png" alt="" width="20" height="20" /><span>Koshtu</span></span>
+                <span class="blog-cover-icon-box" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M224,48H32A16,16,0,0,0,16,64V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48Zm0,16V88H32V64Zm0,128H32V104H224v88Zm-16-24a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h32A8,8,0,0,1,208,168Zm-64,0a8,8,0,0,1-8,8H120a8,8,0,0,1,0-16h16A8,8,0,0,1,144,168Z"/></svg></span>
+              </div>
+              <div class="blog-cover-main"><div class="blog-cover-headline" data-text-uk="Ефект Spendception у цифрах" data-text-en="The Spendception effect">Ефект Spendception у цифрах</div></div>
+            </div>
+            <div class="blog-card-body">
+              <span class="blog-cat-tag" data-i18n="blog_cat_psychology">Психологія</span>
+              <h3 class="heading-6 blog-card-title" data-text-uk="Чому з картки гроші зникають швидше, ніж готівкою" data-text-en="Why money disappears faster from a card than from cash">Чому з картки гроші зникають швидше, ніж готівкою</h3>
+              <div class="blog-card-meta" data-text-uk="1 груд 2026 · 5 хв читання" data-text-en="Dec 1, 2026 · 5 min read">1 груд 2026 · 5 хв читання</div>
+            </div>
+          </a>
+
+          <a href="/blog/50-30-20-kakeibo-chy-pay-yourself-first" class="blog-card reveal-on-scroll" style="--reveal-delay: 160ms">
+            <div class="blog-cover blog-cover-pink">
+              <div class="blog-cover-top">
+                <span class="blog-cover-brand"><img src="/assets/app-icon.png" alt="" width="20" height="20" /><span>Koshtu</span></span>
+                <span class="blog-cover-icon-box" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor"><path d="M184,89.57V84c0-25.08-37.83-44-88-44S8,58.92,8,84v40c0,20.89,26.25,37.49,64,42.46V172c0,25.08,37.83,44,88,44s88-18.92,88-44V132C248,111.3,222.58,94.68,184,89.57ZM96,56c41.15,0,72,14.89,72,28s-30.85,28-72,28S24,97.11,24,84,54.85,56,96,56ZM24,124V106.43C40.79,119.8,66.49,128,96,128s55.21-8.2,72-21.57V124c0,13.11-30.85,28-72,28S24,137.11,24,124Zm136,76c-41.15,0-72-14.89-72-28v-4.15c2.64.1,5.31.15,8,.15,38.22,0,70.85-11.24,83.48-27.88C210.71,143.77,232,155.4,232,166v6C232,185.11,201.15,200,160,200Z"/></svg></span>
+              </div>
+              <div class="blog-cover-main"><div class="blog-cover-headline" data-text-uk="50/30/20 чи японський Kakeibo" data-text-en="50/30/20 vs Kakeibo">50/30/20 чи японський Kakeibo</div></div>
+            </div>
+            <div class="blog-card-body">
+              <span class="blog-cat-tag" data-i18n="blog_cat_budgeting">Бюджет</span>
+              <h3 class="heading-6 blog-card-title" data-text-uk="50/30/20, японський Kakeibo чи Pay Yourself First: підбираємо систему" data-text-en="50/30/20, Japanese Kakeibo, or Pay Yourself First: Pick Your Fit">50/30/20, японський Kakeibo чи Pay Yourself First: підбираємо систему</h3>
+              <div class="blog-card-meta" data-text-uk="25 лис 2026 · 5 хв читання" data-text-en="Nov 25, 2026 · 5 min read">25 лис 2026 · 5 хв читання</div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand-copy"><span class="footer-app-icon" aria-hidden="true"><img src="/assets/app-icon.png" alt="" width="26" height="26" /></span><span class="caption-1 text-secondary" data-i18n="footer_copy">© 2026 Koshtu.app. Всі права захищені.</span></div>
+        <div class="footer-badges">
+          <div class="footer-socials" aria-label="Соціальні мережі">
+            <a href="#" class="social-circle-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#" class="social-circle-link" aria-label="Threads" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 192 192" fill="currentColor" aria-hidden="true"><path d="M141.537 88.9883C140.71 88.5919 139.87 88.2109 139.019 87.8451C137.537 60.5382 122.616 44.905 97.4619 44.905C71.3934 44.905 53.0786 63.8824 53.0786 93.6335C53.0786 123.639 71.4984 142.457 98.0561 142.457C118.887 142.457 133.407 131.782 138.804 114.921H118.423C114.398 123.774 105.748 127.426 97.5252 127.426C80.3708 127.426 69.9678 114.471 69.9678 93.3769C69.9678 72.8256 80.5284 60.108 97.5252 60.108C113.885 60.108 121.788 71.9392 122.955 89.2811C107.037 87.5283 93.0232 90.7303 84.1868 98.7188C76.2486 105.894 72.5833 115.178 74.3218 123.774C76.5165 134.629 86.8279 140.767 98.3976 140.767C113.238 140.767 122.928 132.84 125.797 121.378C127.659 121.728 129.544 121.905 131.442 121.905C148.972 121.905 159 110.871 159 92.8315C159 91.536 158.949 90.2503 158.847 88.9772C154.214 88.2346 148.149 88.0645 141.537 88.9883ZM98.7065 125.59C90.2825 125.59 86.4859 120.468 85.8082 115.342C85.1278 110.188 87.9745 104.912 94.6185 101.405C99.6455 98.751 106.772 97.5283 118.069 98.6678C117.159 116.143 110.283 125.59 98.7065 125.59Z"/></svg></a>
+            <a href="#" class="social-circle-link" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          </div>
+          <a href="https://wall.sololemonx.com/koshtu-app-3osr?utm_source=wall-badge" target="_blank" rel="noopener" class="wall-badge-link" data-wall-badge><img src="https://wall.sololemonx.com/wall-badges/uk-light.png" alt="Ми на wall. Вітрина проєктів фаундерів від solo lemon." width="288" height="72"></a>
+        </div>
+        <ul class="footer-links">
+          <li><a href="/blog" class="footer-link caption-1" data-i18n="footer_blog">Блог</a></li>
+          <li><a href="/about" class="footer-link caption-1" data-i18n="footer_about">Про розробника</a></li>
+          <li><a href="/privacy" class="footer-link caption-1" data-i18n="footer_privacy">Політика конфіденційності</a></li>
+          <li><a href="/terms" class="footer-link caption-1" data-i18n="footer_terms">Умови використання та підтримка</a></li>
+          <li><a href="/account-deletion" class="footer-link caption-1" data-i18n="footer_deletion">Видалення акаунту</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="/app.js?v=20261202a"></script>
+</body>
+</html>
