@@ -22,7 +22,10 @@
 
 ## Key Pages & Resources
 - [Home Page](https://www.koshtu.online/): Official landing page, live mobile app preview, interactive demo, and download links.
-- [Financial Blog](https://www.koshtu.online/blog): 14 bilingual guides on daily limit formulas, success stories from zero, self-control, Stealth Wealth, investing ($100 & DCA, crisis investing, broker checks), spending psychology, Atomic Habits, budgeting systems (50/30/20 & Kakeibo), saving cushions, and debt payoff.
+- [Financial Blog](https://www.koshtu.online/blog): 16 bilingual guides on debt payoff (Monobank/PrivatBank credit limits, UBKI/Diia credit checks, Snowball/Avalanche/Snowflake), daily limit formulas, success stories from zero, self-control, Stealth Wealth, investing ($100 & DCA, crisis investing, broker checks), spending psychology, Atomic Habits, budgeting systems (50/30/20 & Kakeibo), and saving cushions.
+- [How to Close a Credit Limit in Monobank & Privat24](https://www.koshtu.online/blog/yak-zakryty-kredytnyi-limit-monobank-pryvatbank): Step-by-step protocol to zero credit limits, survive the 45-day billing cycle, compare 4 Ukrainian banks, and obtain a Debt-Free Certificate.
+- [Free Credit History Check via Diia & UBKI](https://www.koshtu.online/blog/pereviryty-kredytnu-istoriyu-diia-ubki): Annual free credit report via Diia.AI, ubki.ua, and NBU Registry, disputing errors under Ukrainian law, and UBKI FREEZE protection.
+- [Debt Snowball, Avalanche, Snowflake & Hybrid Payoff](https://www.koshtu.online/blog/snihova-kulya-chy-lavyna): Mathematical vs psychological comparison of 4 debt elimination strategies plus the 3,000–5,000 UAH safety buffer.
 - [How to Calculate Daily Spending Automatically](https://www.koshtu.online/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den): Exact daily budget formula, comparison of Google Sheets, SpendlyAI/Tuvvy, and offline-first Koshtu, plus Snowball and Even Spread modes.
 - [Mohed Altrad: From Zero to $5.8B](https://www.koshtu.online/blog/istoriya-mokheda-altrada-z-nulya): Resilience, operating discipline, and controlling daily chaos when starting from zero.
 - [Ingvar Kamprad & IKEA Frugality](https://www.koshtu.online/blog/oshchadlyvist-inhvara-kamprada-ikea): Avoiding Lifestyle Creep and applying intentional frugality as a strategic edge.

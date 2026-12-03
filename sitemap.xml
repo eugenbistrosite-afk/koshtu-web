@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://www.koshtu.online/blog</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://www.koshtu.online/blog/snihova-kulya-chy-lavyna</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -117,6 +117,18 @@
   <url>
     <loc>https://www.koshtu.online/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.koshtu.online/blog/yak-zakryty-kredytnyi-limit-monobank-pryvatbank</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.koshtu.online/blog/pereviryty-kredytnu-istoriyu-diia-ubki</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
