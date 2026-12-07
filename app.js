@@ -188,7 +188,7 @@
 
       footer_desc:
         'Твій спокійний денний ліміт та трекер повернення боргів із приватним збереженням даних на смартфоні.',
-      badge_apple_top: 'Скоро реліз',
+      badge_apple_top: 'Завантажити в',
       badge_google_top: 'Завантажити в',
       footer_copy: '© 2026 Koshtu.app. Всі права захищені.',
       footer_about: 'Про розробника',
@@ -227,10 +227,11 @@
       blog_sidebar_title: 'Знай свій ліміт на сьогодні',
       blog_sidebar_desc:
         '100% локальний трекер щоденних витрат і боргів без прив’язки банківських карток.',
+      blog_sidebar_btn_apple: 'Завантажити в App Store',
       blog_sidebar_btn: 'Завантажити в Google Play',
       blog_cta_heading: 'Поверни спокійний контроль над бюджетом із Koshtu',
       blog_cta_desc:
-        'Завантаж безкоштовний застосунок на Android, задай бюджет за 30 секунд і бач свій точний ліміт на сьогодні.',
+        'Завантаж безкоштовний застосунок на iOS або Android, задай бюджет за 30 секунд і бач свій точний ліміт на сьогодні.',
 
       /* About Developer Page */
       about_badge: 'Creator & Software Engineer',
@@ -529,7 +530,7 @@
 
       footer_desc:
         'Your calm daily spending limit and debt payoff tracker with private on-device storage.',
-      badge_apple_top: 'Coming soon',
+      badge_apple_top: 'Download on the',
       badge_google_top: 'Get it on',
       footer_copy: '© 2026 Koshtu.app. All rights reserved.',
       footer_about: 'About Developer',
@@ -568,10 +569,11 @@
       blog_sidebar_title: 'Know your safe limit today',
       blog_sidebar_desc:
         '100% private offline daily spending limit & debt tracker with zero bank linking.',
+      blog_sidebar_btn_apple: 'Download on App Store',
       blog_sidebar_btn: 'Get on Google Play',
       blog_cta_heading: 'Bring calm control back to your budget with Koshtu',
       blog_cta_desc:
-        'Download the free Android app, set your first budget in 30 seconds, and see your exact safe allowance for today.',
+        'Download the free app for iOS or Android, set your first budget in 30 seconds, and see your exact safe allowance for today.',
 
       /* About Developer Page */
       about_badge: 'Creator & Software Engineer',

@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=20261202c" />
+  <link rel="stylesheet" href="/styles.css?v=20261207a" />
 
   <!-- Structured Data: Blog -->
   <script type="application/ld+json">
@@ -267,7 +267,7 @@
           <span class="lang-label lang-label-ua">UA</span>
         </button>
 
-        <a href="https://play.google.com/store/apps/details?id=online.koshtu.app&referrer=utm_source%3Dkoshtu_website%26utm_medium%3Dcta_button%26utm_campaign%3Dorganic_web" target="_blank" rel="noopener noreferrer" class="btn btn-nav-illustrative button-sm nav-cta-desktop" data-i18n="nav_cta">Спробувати</a>
+        <a href="#blog-download-cta" class="btn btn-nav-illustrative button-sm nav-cta-desktop" data-i18n="nav_cta">Спробувати</a>
         <button
           type="button"
           class="menu-toggle"
@@ -654,7 +654,7 @@
     </section>
 
     <!-- 4. BOTTOM CTA -->
-    <section class="blog-section">
+    <section class="blog-section" id="blog-download-cta">
       <div class="container">
         <div class="final-cta-box reveal-on-scroll" data-scale-stage>
           <div class="cta-app-icon" aria-hidden="true">
@@ -664,7 +664,7 @@
             Поверни спокійний контроль над бюджетом із Koshtu
           </h2>
           <p class="title-2" style="max-width: 600px; color: #1F2937;" data-i18n="blog_cta_desc">
-            Завантаж безкоштовний застосунок на Android, задай бюджет за 30 секунд і бач свій точний ліміт на сьогодні.
+            Завантаж безкоштовний застосунок на iOS або Android, задай бюджет за 30 секунд і бач свій точний ліміт на сьогодні.
           </p>
           <div class="store-badges-row" style="justify-content: center;">
             <a
@@ -682,15 +682,20 @@
               </div>
             </a>
 
-            <div class="store-badge is-coming-soon" role="status" aria-disabled="true">
+            <a
+              href="https://apps.apple.com/us/app/koshtu-%D0%BE%D0%B1%D0%BB%D1%96%D0%BA-%D0%B2%D0%B8%D1%82%D1%80%D0%B0%D1%82-%D1%96-%D0%BB%D1%96%D0%BC%D1%96%D1%82/id6842141567"
+              class="store-badge"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
                 <path d="M128.23,40A40.06,40.06,0,0,1,168,0a8,8,0,0,1,8,8,40.06,40.06,0,0,1-39.77,40,8,8,0,0,1-8-8ZM215.13,182.84c-8.69,20.36-25.87,57.16-49.76,57.16-12.56,0-18.89-4.14-24.47-7.79-5.25-3.43-9.8-6.41-17.9-6.41-7.82,0-12.42,3-17.75,6.49-5.57,3.64-11.89,7.71-24.15,7.71-22.25,0-41.15-39.11-49.26-62.18-10.17-28.91-8.52-58.13,4.41-78.18A62.08,62.08,0,0,1,90,69.76c12.06,0,19.72,3.88,25.88,7,5.23,2.65,9.36,4.74,13.66,4.74,3.87,0,7.84-2,13.06-4.7,6.29-3.22,14.12-7.23,26.15-7.23a60.35,60.35,0,0,1,51.67,28.76,7.92,7.92,0,0,1-2.55,11.27c-12.92,7.57-20.51,20.89-19.83,34.77.72,14.66,9.54,27.18,23,33.47A8,8,0,0,1,215.13,182.84Z"/>
               </svg>
               <div class="store-badge-meta">
-                <span class="caption-5 store-soon-pill" data-i18n="badge_apple_top">Скоро реліз</span>
+                <span class="caption-5" style="opacity: 0.8;" data-i18n="badge_apple_top">Завантажити в</span>
                 <span class="button-sm">App Store</span>
               </div>
-            </div>
+            </a>
           </div>
         </div>
       </div>
@@ -733,6 +738,6 @@
     </div>
   </footer>
 
-  <script src="/app.js?v=20261202c"></script>
+  <script src="/app.js?v=20261207a"></script>
 </body>
 </html>

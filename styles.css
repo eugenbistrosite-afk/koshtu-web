@@ -3196,6 +3196,13 @@ html[lang="en"] [data-lang-block="uk"] {
   font-size: 1rem;
 }
 
+.article-callout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
 .article-sidebar {
   position: sticky;
   top: 108px;
@@ -3253,6 +3260,16 @@ html[lang="en"] [data-lang-block="uk"] {
   width: 40px;
   height: 40px;
   border-radius: 10px;
+}
+
+.article-promo-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.article-promo-actions .btn {
+  width: 100%;
 }
 
 .article-related {
