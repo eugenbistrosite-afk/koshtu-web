@@ -2171,7 +2171,8 @@ p, li, dd, blockquote,
   gap: var(--sp-200);
 }
 
-.wall-badge-link {
+.wall-badge-link,
+.footer-badges > a {
   display: inline-flex;
   align-items: center;
   flex-shrink: 0;
@@ -2179,15 +2180,18 @@ p, li, dd, blockquote,
   transition: transform 250ms var(--ease-out-weighted), opacity 250ms var(--ease-out-weighted);
 }
 
-.wall-badge-link:hover {
+.wall-badge-link:hover,
+.footer-badges > a:hover {
   transform: translateY(-2px);
 }
 
-.wall-badge-link:active {
+.wall-badge-link:active,
+.footer-badges > a:active {
   transform: translateY(0);
 }
 
-.wall-badge-link img {
+.wall-badge-link img,
+.footer-badges > a img {
   display: block;
   height: 44px;
   width: auto;
