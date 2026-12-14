@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=20261207b" />
+  <link rel="stylesheet" href="/styles.css?v=20261214b" />
 
   <script type="application/ld+json">
   {
@@ -132,6 +132,14 @@
       <div class="container">
         <a href="/blog" class="article-back-link"><span aria-hidden="true">←</span><span data-i18n="blog_back_link">Усі статті блогу</span></a>
 
+        <nav class="article-breadcrumbs" aria-label="Breadcrumb">
+          <a href="/" data-text-uk="Головна" data-text-en="Home">Головна</a>
+          <span class="article-breadcrumbs-sep" aria-hidden="true">/</span>
+          <a href="/blog" data-text-uk="Блог" data-text-en="Blog">Блог</a>
+          <span class="article-breadcrumbs-sep" aria-hidden="true">/</span>
+          <a href="/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den" data-text-uk="Щоденний бюджет і планування" data-text-en="Daily Budgeting & Systems">Щоденний бюджет і планування</a>
+        </nav>
+
         <div class="article-meta-bar reveal-on-scroll">
           <span class="blog-cat-tag blog-cat-budgeting" data-i18n="blog_cat_budgeting">Бюджет</span>
           <span class="caption-1 text-secondary mono-num" data-text-uk="28 листопада 2026 · 5 хв читання" data-text-en="November 28, 2026 · 5 min read">28 листопада 2026 · 5 хв читання</span>
@@ -228,6 +236,16 @@
               </table>
             </div>
 
+            <nav class="cluster-spoke-box" aria-label="Пов’язані статті кластера">
+              <span class="cluster-box-eyebrow">Тема кластера: Щоденний бюджет і планування</span>
+              <h3 class="cluster-box-title">Читайте далі в межах цього гіда</h3>
+              <ul class="cluster-link-list">
+                <li class="cluster-link-item"><span class="cluster-link-badge">Гід</span><a href="/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den">Як автоматично розрахувати витрати на день: формули й інструменти</a></li>
+                <li class="cluster-link-item"><a href="/blog/50-30-20-kakeibo-chy-pay-yourself-first">50/30/20, японський Kakeibo чи Pay Yourself First: вибір системи бюджету</a></li>
+                <li class="cluster-link-item"><a href="/blog/chomu-z-kartky-groshi-znykayut-shvydshe">Психологія карткових витрат: чому гроші з картки зникають швидше (Spendception)</a></li>
+              </ul>
+            </nav>
+
             <div class="article-callout bg-mint">
               <h3>Вбудовані алгоритми Koshtu</h3>
               <p>
@@ -266,6 +284,16 @@
               <li><strong>Even Spread (steady stability):</strong> the <span class="mono-num">300 UAH</span> distributes evenly across remaining days (<span class="mono-num">+30 UAH/day</span> over 10 remaining days).</li>
               <li><strong>Hard Limit / Piggy Bank (focused saving):</strong> the <span class="mono-num">300 UAH</span> locks straight into savings or debt payoff while tomorrow resets to <span class="mono-num">500 UAH</span>.</li>
             </ol>
+
+            <nav class="cluster-spoke-box" aria-label="Cluster related articles">
+              <span class="cluster-box-eyebrow">Topic Cluster: Daily Budgeting & Systems</span>
+              <h3 class="cluster-box-title">Continue exploring this topic cluster</h3>
+              <ul class="cluster-link-list">
+                <li class="cluster-link-item"><span class="cluster-link-badge">Guide</span><a href="/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den">How to automatically calculate daily spending limits: formulas & tools</a></li>
+                <li class="cluster-link-item"><a href="/blog/50-30-20-kakeibo-chy-pay-yourself-first">50/30/20, Japanese Kakeibo, or Pay Yourself First: picking your budget system</a></li>
+                <li class="cluster-link-item"><a href="/blog/chomu-z-kartky-groshi-znykayut-shvydshe">Why money disappears faster from cards than cash: Pain of Paying & Spendception</a></li>
+              </ul>
+            </nav>
 
             <div class="article-callout bg-mint">
               <h3>Built-In Rollover Algorithms in Koshtu</h3>
