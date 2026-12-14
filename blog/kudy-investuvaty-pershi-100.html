@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=20261214b" />
+  <link rel="stylesheet" href="/styles.css?v=20261214c" />
 
   <script type="application/ld+json">
   {
@@ -75,6 +75,35 @@
             "position": 3,
             "name": "Куди інвестувати перші $100: правило 72, магія DCA та як оцінити актив без диплома фінансиста",
             "item": "https://www.koshtu.online/blog/kudy-investuvaty-pershi-100"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Чи є сенс починати інвестувати лише зі $100?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Так: перші $100 формують практичну звичку DCA, вчать розбиратися в комісіях і знижують страх волатильності, перш ніж ви почнете оперувати тисячами доларів."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Як працює правило 72 для оцінки інвестицій?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Поділіть 72 на очікувану річну дохідність у відсотках: отримаєте кількість років для подвоєння суми. Наприклад, при 9% річних $100 перетворяться на $200 приблизно за 8 років."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "На яку комісію ETF дивитися новачкові?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Для індексних ETF на широкий ринок (типу S&P 500 або FTSE All-World) нормальний Expense Ratio становить 0,03–0,22% на рік; фонди з комісією понад 1% з’їдають значну частку складного відсотка."
+            }
           }
         ]
       }
@@ -200,7 +229,12 @@
       <div class="article-layout">
         <article class="article-prose">
           <div data-lang-block="uk" class="article-prose">
-            <h2 id="entry-barrier">1. Подолання синдрому високого порогу входу</h2>
+                        <aside class="article-tldr" aria-label="Коротка відповідь">
+              <span class="article-tldr-label">Коротка відповідь</span>
+              <p>Починати інвестувати можна навіть зі $100 через дробні ETF на широкий ринок або ОВДП, спираючись на регулярне усереднення (DCA) замість пошуку «ідеального моменту». За правилом 72 при 9% річних капітал подвоюється приблизно за 8 років, якщо тримати низькі комісії фонду (TER < 0,2%).</p>
+            </aside>
+
+<h2 id="entry-barrier">1. Подолання синдрому високого порогу входу</h2>
             <p>
               Поширена омана серед початківців полягає в тому, що фондовий ринок вимагає значного стартового капіталу або щоденного аналізу складних біржових терміналів. Реальність сучасної інвестиційної інфраструктури інша: наявність навіть 100 доларів (або еквівалента в кілька тисяч гривень) відкриває доступ до глобальних індексних фондів завдяки дробленню акцій (Fractional Shares). Справжня проблема полягає не в розмірі початкової суми, а у хибному прагненні вгадати ідеальний момент входу (Market Timing), що в 90% випадків призводить до збитків.
             </p>
@@ -260,6 +294,22 @@
               </table>
             </div>
 
+            <h2 id="faq">5. Часті запитання про перші інвестиції (FAQ)</h2>
+            <div class="article-faq-list">
+              <div class="article-faq-item">
+                <h3>Чи є сенс починати інвестувати лише зі $100?</h3>
+                <p>Так: перші $100 формують практичну звичку DCA, вчать розбиратися в комісіях і знижують страх волатильності, перш ніж ви почнете оперувати тисячами доларів.</p>
+              </div>
+              <div class="article-faq-item">
+                <h3>Як працює правило 72 для оцінки інвестицій?</h3>
+                <p>Поділіть 72 на очікувану річну дохідність у відсотках: отримаєте кількість років для подвоєння суми. Наприклад, при 9% річних $100 перетворяться на $200 приблизно за 8 років.</p>
+              </div>
+              <div class="article-faq-item">
+                <h3>На яку комісію ETF дивитися новачкові?</h3>
+                <p>Для індексних ETF на широкий ринок (типу S&P 500 або FTSE All-World) нормальний Expense Ratio становить 0,03–0,22% на рік; фонди з комісією понад 1% з’їдають значну частку складного відсотка.</p>
+              </div>
+            </div>
+
             <nav class="cluster-hub-nav" aria-label="Навігація по кластеру">
               <span class="cluster-box-eyebrow">Кластер: Перші інвестиції та захист</span>
               <h3 class="cluster-box-title">У цьому оглядовому гіді та суміжних статтях</h3>
@@ -268,7 +318,8 @@
                 <a href="#dca-magic" class="cluster-toc-pill">2. Магія стратегії DCA</a>
                 <a href="#rule-72" class="cluster-toc-pill">3. Правило 72: подвоєння капіталу</a>
                 <a href="#asset-filter" class="cluster-toc-pill">4. Фільтр: P/E, P/B та комісії ETF</a>
-              </div>
+                <a href="#faq" class="cluster-toc-pill">5. Часті запитання (FAQ)</a>
+  </div>
               <ul class="cluster-link-list">
                 <li class="cluster-link-item"><a href="/blog/chervoni-praportsi-investytsiy">Червоні прапорці інвестицій: перевірка брокера в НКЦПФР, SIPC та W-8BEN</a></li>
                 <li class="cluster-link-item"><a href="/blog/uroky-hetti-hrin-koroleva-voll-strit">Уроки «Королеви Волл-стріт» Гетті Грін: ліквідність та інвестиції в кризу</a></li>
@@ -293,7 +344,12 @@
           </div>
 
           <div data-lang-block="en" class="article-prose">
-            <h2 id="entry-barrier-en">1. Breaking the “High Entry Barrier” Myth</h2>
+                        <aside class="article-tldr" aria-label="Quick answer">
+              <span class="article-tldr-label">Quick answer</span>
+              <p>You can start investing with $100 using fractional broad-market ETFs or sovereign bonds via consistent Dollar-Cost Averaging (DCA) rather than market timing. By the Rule of 72, a 9% annual return doubles capital in ~8 years when you keep fund expense ratios below 0.2%.</p>
+            </aside>
+
+<h2 id="entry-barrier-en">1. Breaking the “High Entry Barrier” Myth</h2>
             <p>
               A common misconception among beginners is that stock investing requires thousands of dollars or staring at complex trading terminals all day. Modern brokerage infrastructure makes broad index funds accessible even with $100 thanks to fractional shares. The real trap isn’t starting small—it is trying to predict the perfect entry moment (Market Timing), which leads to underperformance in roughly 90% of attempts.
             </p>
@@ -353,6 +409,22 @@
               </table>
             </div>
 
+            <h2 id="faq-en">5. Frequently Asked Questions on Investing Your First $100</h2>
+            <div class="article-faq-list">
+              <div class="article-faq-item">
+                <h3>Is investing just $100 actually worth starting?</h3>
+                <p>Yes: your first $100 builds consistent Dollar-Cost Averaging habits, teaches fee awareness, and removes market-volatility fear while stakes are low.</p>
+              </div>
+              <div class="article-faq-item">
+                <h3>How does the Rule of 72 estimate capital growth?</h3>
+                <p>Divide 72 by your expected annual percentage return to estimate years to double your money—at 9% annualized, $100 doubles to $200 in roughly 8 years.</p>
+              </div>
+              <div class="article-faq-item">
+                <h3>What ETF Expense Ratio should beginners look for?</h3>
+                <p>Target broad-market index ETFs with an Expense Ratio between 0.03% and 0.22% per year; fees above 1% heavily erode long-term compounding.</p>
+              </div>
+            </div>
+
             <nav class="cluster-hub-nav" aria-label="Cluster hub navigation">
               <span class="cluster-box-eyebrow">Cluster Guide: First Investments & Safety</span>
               <h3 class="cluster-box-title">In this pillar guide & cluster articles</h3>
@@ -361,7 +433,8 @@
                 <a href="#dca-magic-en" class="cluster-toc-pill">2. The magic of DCA</a>
                 <a href="#rule-72-en" class="cluster-toc-pill">3. The Rule of 72</a>
                 <a href="#asset-filter-en" class="cluster-toc-pill">4. P/E, P/B & ETF fees</a>
-              </div>
+                <a href="#faq-en" class="cluster-toc-pill">5. Investing $100 FAQ</a>
+  </div>
               <ul class="cluster-link-list">
                 <li class="cluster-link-item"><a href="/blog/chervoni-praportsi-investytsiy">Investment red flags: verifying brokers in NSSMC, SIPC & W-8BEN tax form</a></li>
                 <li class="cluster-link-item"><a href="/blog/uroky-hetti-hrin-koroleva-voll-strit">Lessons from Hetty Green: crisis liquidity and contrarian investing</a></li>
@@ -394,12 +467,14 @@
               <li><a href="#dca-magic" class="article-toc-link">2. Магія стратегії DCA</a></li>
               <li><a href="#rule-72" class="article-toc-link">3. Правило 72: подвоєння капіталу</a></li>
               <li><a href="#asset-filter" class="article-toc-link">4. Фільтр: P/E, P/B та комісії ETF</a></li>
+              <li><a href="#faq" class="article-toc-link">5. Часті запитання (FAQ)</a></li>
             </ul>
             <ul class="article-toc-list" data-lang-block="en">
               <li><a href="#entry-barrier-en" class="article-toc-link">1. Breaking the entry barrier</a></li>
               <li><a href="#dca-magic-en" class="article-toc-link">2. The magic of DCA</a></li>
               <li><a href="#rule-72-en" class="article-toc-link">3. The Rule of 72</a></li>
               <li><a href="#asset-filter-en" class="article-toc-link">4. P/E, P/B & ETF fees</a></li>
+              <li><a href="#faq-en" class="article-toc-link">5. Investing $100 FAQ</a></li>
             </ul>
           </nav>
 
