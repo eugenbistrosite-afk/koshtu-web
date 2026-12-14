@@ -40,6 +40,21 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "ProfilePage",
+        "@id": "https://www.koshtu.online/about#webpage",
+        "url": "https://www.koshtu.online/about",
+        "name": "Про розробника — Євген Ковальчук | Koshtu",
+        "inLanguage": "uk",
+        "isPartOf": {
+          "@id": "https://www.koshtu.online/#website"
+        },
+        "mainEntity": {
+          "@id": "https://www.koshtu.online/about#person"
+        },
+        "datePublished": "2026-11-06T09:00:00+02:00",
+        "dateModified": "2026-12-14T13:00:00+02:00"
+      },
+      {
         "@type": "Person",
         "name": "Eugen Kovalchuk",
         "jobTitle": "Product & Mobile Engineer",
@@ -50,7 +65,8 @@
           "https://github.com/eugenbistrosite-afk",
           "https://www.instagram.com/koshtu.app/",
           "https://www.threads.com/@koshtu.app"
-        ]
+        ],
+        "@id": "https://www.koshtu.online/about#person"
       },
       {
         "@type": "BreadcrumbList",
