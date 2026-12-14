@@ -12,6 +12,7 @@
 - **Pricing**: Free to download / Freemium
 - **Privacy Model**: 100% Offline, Local Storage on device (AsyncStorage). Zero server tracking, no bank credentials or transaction syncing required.
 - **Creator & Developer**: Eugen Kovalchuk (https://www.eugenkovalchuk.online)
+- **Social Media**: Instagram (https://www.instagram.com/koshtu.app/), Threads (https://www.threads.com/@koshtu.app)
 - **Contact Email**: eugen.bistrosite@gmail.com
 
 ## Core Value Proposition & Features

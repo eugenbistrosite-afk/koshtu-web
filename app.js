@@ -822,6 +822,11 @@
       el.textContent = lang === 'en' ? el.getAttribute('data-text-en') : el.getAttribute('data-text-uk');
     });
 
+    /* Localized aria-label attributes (e.g. social icon links) */
+    document.querySelectorAll('[data-aria-uk][data-aria-en]').forEach((el) => {
+      el.setAttribute('aria-label', lang === 'en' ? el.getAttribute('data-aria-en') : el.getAttribute('data-aria-uk'));
+    });
+
     /* Update document title if bilingual titles are defined on <body> */
     if (document.body) {
       const pageTitle = lang === 'en' ? document.body.dataset.titleEn : document.body.dataset.titleUk;
