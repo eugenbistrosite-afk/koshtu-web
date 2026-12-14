@@ -27,8 +27,8 @@
   <meta name="twitter:description" content="Дізнайтеся більше про Євгена Ковальчука, автора мобільного застосунку для контролю щоденного ліміту Koshtu." />
   <meta name="twitter:image" content="https://www.koshtu.online/assets/eugen-kovalchuk.jpg" />
 
-  <link rel="icon" type="image/png" href="assets/app-icon.png" />
-  <link rel="apple-touch-icon" href="assets/app-icon.png" />
+  <link rel="icon" type="image/png" href="assets/app-icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -96,7 +96,7 @@
     <nav class="floating-nav" aria-label="Головна навігація">
       <a href="/" class="brand-link" aria-label="Koshtu.app — На головну">
         <span class="brand-mark" aria-hidden="true">
-          <img src="assets/app-icon.png" alt="" width="34" height="34" class="brand-icon-img" />
+          <img src="assets/app-icon-168.webp" alt="" width="34" height="34" class="brand-icon-img" decoding="async" />
         </span>
         <span class="title-3">Koshtu.app</span>
       </a>
@@ -118,7 +118,7 @@
             <div class="nav-mega-grid">
               <a href="/about" class="nav-mega-card" role="menuitem">
                 <div class="nav-mega-thumb bg-mint">
-                  <img src="assets/eugen-kovalchuk.jpg" alt="" class="nav-mega-avatar" width="56" height="56" />
+                  <img src="assets/eugen-kovalchuk-112.webp" alt="" class="nav-mega-avatar" width="56" height="56" loading="lazy" decoding="async" />
                 </div>
                 <div class="nav-mega-title" data-i18n="footer_about">Про розробника</div>
                 <ul class="nav-mega-list">
@@ -258,14 +258,19 @@
       <!-- Profile Stage -->
       <section class="author-stage">
         <div class="author-photo-wrap">
-          <img
-            src="assets/eugen-kovalchuk.jpg"
-            alt="Євген Ковальчук — розробник Koshtu"
-            class="author-photo-img"
-            width="340"
-            height="453"
-            loading="eager"
-          />
+          <picture style="display: contents;">
+            <source srcset="assets/eugen-kovalchuk.webp" type="image/webp" />
+            <img
+              src="assets/eugen-kovalchuk.jpg"
+              alt="Євген Ковальчук — розробник Koshtu"
+              class="author-photo-img"
+              width="340"
+              height="453"
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </picture>
         </div>
 
         <div class="author-info">
@@ -430,7 +435,7 @@
     <div class="container footer-inner">
       <div class="footer-brand-copy">
         <span class="footer-app-icon" aria-hidden="true">
-          <img src="assets/app-icon.png" alt="" width="26" height="26" />
+          <img src="assets/app-icon-168.webp" alt="" width="26" height="26" decoding="async" loading="lazy" />
         </span>
         <span class="caption-1 text-secondary" data-i18n="footer_copy">© 2026 Koshtu.app. Всі права захищені.</span>
       </div>
@@ -465,7 +470,7 @@
     </div>
   </footer>
 
-  <script src="app.js?v=20261207a"></script>
+  <script src="app.js?v=20261207a" defer></script>
 </body>
 </html>
 
