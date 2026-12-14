@@ -33,6 +33,42 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css?v=20261201b" />
 
+  <!-- Structured Data: WebPage & BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.koshtu.online/terms#webpage",
+        "url": "https://www.koshtu.online/terms",
+        "name": "Умови використання (Terms of Use) та Підтримка — Koshtu",
+        "inLanguage": ["uk", "en"],
+        "isPartOf": {
+          "@id": "https://www.koshtu.online/#website"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Головна",
+            "item": "https://www.koshtu.online/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Умови використання",
+            "item": "https://www.koshtu.online/terms"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <!-- Google tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-6B2R3BJ0L1"></script>
   <script>

@@ -39,11 +39,33 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css?v=20261207b" />
 
-  <!-- Structured Data: WebSite, SoftwareApplication, FAQPage -->
+  <!-- Structured Data: Organization, WebSite, SoftwareApplication, FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.koshtu.online/#organization",
+        "name": "Koshtu",
+        "alternateName": "Кошту",
+        "url": "https://www.koshtu.online/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.koshtu.online/assets/app-icon.png"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Eugen Kovalchuk",
+          "url": "https://www.eugenkovalchuk.online"
+        },
+        "sameAs": [
+          "https://www.instagram.com/koshtu.app/",
+          "https://apps.apple.com/app/id6842141567",
+          "https://play.google.com/store/apps/details?id=online.koshtu.app",
+          "https://www.eugenkovalchuk.online"
+        ]
+      },
       {
         "@type": "WebSite",
         "@id": "https://www.koshtu.online/#website",
@@ -52,9 +74,7 @@
         "description": "Персональний трекер денних лімітів і калькулятор повернення боргів з повною приватністю на пристрої.",
         "inLanguage": ["uk", "en"],
         "publisher": {
-          "@type": "Person",
-          "name": "Eugen Kovalchuk",
-          "url": "https://www.eugenkovalchuk.online"
+          "@id": "https://www.koshtu.online/#organization"
         }
       },
       {

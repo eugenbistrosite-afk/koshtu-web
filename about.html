@@ -34,18 +34,40 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css?v=20261207a" />
 
-  <!-- Structured Data: Person -->
+  <!-- Structured Data: Person & BreadcrumbList -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Eugen Kovalchuk",
-    "jobTitle": "Product & Mobile Engineer",
-    "image": "https://www.koshtu.online/assets/eugen-kovalchuk.jpg",
-    "url": "https://www.eugenkovalchuk.online",
-    "sameAs": [
-      "https://www.linkedin.com/in/eugen-kovalchuk-324694214/",
-      "https://github.com/eugenbistrosite-afk"
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Eugen Kovalchuk",
+        "jobTitle": "Product & Mobile Engineer",
+        "image": "https://www.koshtu.online/assets/eugen-kovalchuk.jpg",
+        "url": "https://www.eugenkovalchuk.online",
+        "sameAs": [
+          "https://www.linkedin.com/in/eugen-kovalchuk-324694214/",
+          "https://github.com/eugenbistrosite-afk",
+          "https://www.instagram.com/koshtu.app/"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Головна",
+            "item": "https://www.koshtu.online/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Про розробника",
+            "item": "https://www.koshtu.online/about"
+          }
+        ]
+      }
     ]
   }
   </script>

@@ -21,27 +21,43 @@
 - **Multi-Currency Support (Мультивалютність)**: Native support for Ukrainian Hryvnia (₴), US Dollar ($), Euro (€), Polish Zloty (zł), and British Pound (£).
 - **Zero Banking Risk**: Does not connect to banking APIs or read SMS, providing complete financial confidentiality.
 
-## Key Pages & Resources
-- [Home Page](https://www.koshtu.online/): Official landing page, live mobile app preview, interactive demo, and download links.
-- [Financial Blog](https://www.koshtu.online/blog): 16 bilingual guides on debt payoff (Monobank/PrivatBank credit limits, UBKI/Diia credit checks, Snowball/Avalanche/Snowflake), daily limit formulas, success stories from zero, self-control, Stealth Wealth, investing ($100 & DCA, crisis investing, broker checks), spending psychology, Atomic Habits, budgeting systems (50/30/20 & Kakeibo), and saving cushions.
-- [How to Close a Credit Limit in Monobank & Privat24](https://www.koshtu.online/blog/yak-zakryty-kredytnyi-limit-monobank-pryvatbank): Step-by-step protocol to zero credit limits, survive the 45-day billing cycle, compare 4 Ukrainian banks, and obtain a Debt-Free Certificate.
-- [Free Credit History Check via Diia & UBKI](https://www.koshtu.online/blog/pereviryty-kredytnu-istoriyu-diia-ubki): Annual free credit report via Diia.AI, ubki.ua, and NBU Registry, disputing errors under Ukrainian law, and UBKI FREEZE protection.
-- [Debt Snowball, Avalanche, Snowflake & Hybrid Payoff](https://www.koshtu.online/blog/snihova-kulya-chy-lavyna): Mathematical vs psychological comparison of 4 debt elimination strategies plus the 3,000–5,000 UAH safety buffer.
-- [How to Calculate Daily Spending Automatically](https://www.koshtu.online/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den): Exact daily budget formula, comparison of Google Sheets, SpendlyAI/Tuvvy, and offline-first Koshtu, plus Snowball and Even Spread modes.
-- [Mohed Altrad: From Zero to $5.8B](https://www.koshtu.online/blog/istoriya-mokheda-altrada-z-nulya): Resilience, operating discipline, and controlling daily chaos when starting from zero.
-- [Ingvar Kamprad & IKEA Frugality](https://www.koshtu.online/blog/oshchadlyvist-inhvara-kamprada-ikea): Avoiding Lifestyle Creep and applying intentional frugality as a strategic edge.
-- [Hetty Green: Crisis Investing](https://www.koshtu.online/blog/uroky-hetti-hrin-koroleva-voll-strit): Liquidity reserves, contrarian investing, and the 24-hour spending pause during market panics.
-- [Stealth Wealth & Small Steps](https://www.koshtu.online/blog/tykhe-bahatstvo-kapital-u-nestabilni-chasy): Ronald Read’s $8M lesson, building a psychological reserve, and eliminating spreadsheet fatigue.
-- [First $100 & DCA](https://www.koshtu.online/blog/kudy-investuvaty-pershi-100): Rule of 72, Dollar-Cost Averaging, and evaluating P/E, P/B, and ETF Expense Ratio.
-- [Why Money Disappears Faster From Cards](https://www.koshtu.online/blog/chomu-z-kartky-groshi-znykayut-shvydshe): Deep dive into Pain of Paying, Spendception, and daily spending allowances.
-- [Daily Limit Rollover Modes](https://www.koshtu.online/blog/pravylo-shchodennoho-limitu): Snowball, Even Spread, and Hard Limit daily budget models.
-- [About the Developer](https://www.koshtu.online/about): Background, philosophy, and portfolio of creator Eugen Kovalchuk.
+## Key Pages & Legal Documentation
+- [Home Page](https://www.koshtu.online/): Official landing page, live mobile app preview, interactive daily limit calculator demo, and store download links.
+- [Financial Blog Hub](https://www.koshtu.online/blog): 16 bilingual guides (UA & EN) grouped into 5 topical clusters: daily budgeting, debt elimination, spending psychology, savings & wealth building, and first investments.
+- [About the Developer](https://www.koshtu.online/about): Background, product philosophy, and portfolio of creator Eugen Kovalchuk.
 - [Privacy Policy](https://www.koshtu.online/privacy): Complete privacy and offline data retention policy.
 - [Terms & Support](https://www.koshtu.online/terms): Terms of use, subscription management, and user support contact.
 - [Account Deletion](https://www.koshtu.online/account-deletion): Instructions for instant local data wipe or account management.
+
+## Financial Blog Clusters (16 Bilingual Guides)
+
+### 1. Daily Budgeting & Allowance Systems
+- **[Pillar] [How to Calculate Daily Spending Automatically](https://www.koshtu.online/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den)**: Exact daily budget formula, comparison of Google Sheets, SpendlyAI/Tuvvy, and offline-first Koshtu, plus Snowball and Even Spread modes.
+- [Daily Limit Rollover Modes](https://www.koshtu.online/blog/pravylo-shchodennoho-limitu): Snowball, Even Spread, and Piggy Bank daily budget models for managing leftovers.
+- [50/30/20, Kakeibo, or Pay Yourself First](https://www.koshtu.online/blog/50-30-20-kakeibo-chy-pay-yourself-first): Practical comparison of three leading budgeting methodologies to pick a sustainable routine.
+
+### 2. Debt Elimination & Credit Hygiene
+- **[Pillar] [Debt Snowball, Avalanche, Snowflake & Hybrid Payoff](https://www.koshtu.online/blog/snihova-kulya-chy-lavyna)**: Mathematical vs psychological comparison of 4 debt elimination strategies plus the 3,000–5,000 UAH safety buffer.
+- [How to Close a Credit Limit in Monobank & Privat24](https://www.koshtu.online/blog/yak-zakryty-kredytnyi-limit-monobank-pryvatbank): Step-by-step protocol to zero credit limits, survive the 45-day billing cycle, compare 4 Ukrainian banks, and obtain a Debt-Free Certificate.
+- [Free Credit History Check via Diia & UBKI](https://www.koshtu.online/blog/pereviryty-kredytnu-istoriyu-diia-ubki): Annual free credit report via Diia.AI, ubki.ua, and NBU Registry, disputing errors under Ukrainian law, and UBKI FREEZE protection.
+
+### 3. Spending Psychology & Financial Self-Control
+- **[Pillar] [Battle of Two Selves & Impulse Buying](https://www.koshtu.online/blog/bytva-dvokh-ya-impulsyvni-pokupky)**: Behavioral economics (Planner vs Doer, Kahneman loss aversion) and the 30-day rule to stop impulse clutter.
+- [Why Money Disappears Faster From Cards](https://www.koshtu.online/blog/chomu-z-kartky-groshi-znykayut-shvydshe): Deep dive into Pain of Paying, Spendception, and daily spending allowances.
+- [1% Micro-Improvements & Atomic Habits for Your Wallet](https://www.koshtu.online/blog/metod-mikropokrashchen-atomni-zvychky): Why complex spreadsheets fail on day 4, (1.01)^365 habit compounding, and Habit Stacking.
+
+### 4. Financial Cushion, Saving & Capital Building
+- **[Pillar] [Financial Parachute: Emergency Fund Before Investing](https://www.koshtu.online/blog/finansova-podushka-pered-investytsiyamy)**: How to build a 3–6 month reserve, avoid Revenge Spending, and automate micro-transfers.
+- [Stealth Wealth & Small Steps](https://www.koshtu.online/blog/tykhe-bahatstvo-kapital-u-nestabilni-chasy): Ronald Read’s $8M lesson, building a psychological reserve, and eliminating spreadsheet fatigue.
+- [Ingvar Kamprad & IKEA Frugality](https://www.koshtu.online/blog/oshchadlyvist-inhvara-kamprada-ikea): Avoiding Lifestyle Creep and applying intentional frugality as a strategic edge.
+- [Mohed Altrad: From Zero to $5.8B](https://www.koshtu.online/blog/istoriya-mokheda-altrada-z-nulya): Resilience, operating discipline, and controlling daily chaos when starting from zero.
+
+### 5. First Investments & Fraud Protection
+- **[Pillar] [First $100, Rule of 72 & DCA](https://www.koshtu.online/blog/kudy-investuvaty-pershi-100)**: Fractional shares, Dollar-Cost Averaging, and screening P/E, P/B, and ETF Expense Ratio.
+- [Investment Red Flags: Verifying Brokers (NSSMC & SIPC)](https://www.koshtu.online/blog/chervoni-praportsi-investytsiy): Detecting scam brokers in Ukrainian and Tier-1 registries, SIPC protection, and W-8BEN tax compliance.
+- [Hetty Green: Crisis Investing](https://www.koshtu.online/blog/uroky-hetti-hrin-koroleva-voll-strit): Liquidity reserves, contrarian investing, and the 24-hour spending pause during market panics.
 
 ## Target Audience
 - Individuals looking to stop living paycheck to paycheck by knowing their exact daily limit.
 - Users who want to pay off consumer debts, personal loans, or credit cards systematically.
 - Privacy-conscious people who refuse to share open banking access or bank credentials with third-party servers.
-
