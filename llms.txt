@@ -24,18 +24,19 @@
 
 ## Key Pages & Legal Documentation
 - [Home Page](https://www.koshtu.online/): Official landing page, live mobile app preview, interactive daily limit calculator demo, and store download links.
-- [Financial Blog Hub](https://www.koshtu.online/blog): 16 bilingual guides (UA & EN) grouped into 5 topical clusters: daily budgeting, debt elimination, spending psychology, savings & wealth building, and first investments.
+- [Financial Blog Hub](https://www.koshtu.online/blog): 17 bilingual guides (UA & EN) grouped into 5 topical clusters: daily budgeting, debt elimination, spending psychology, savings & wealth building, and first investments.
 - [About the Developer](https://www.koshtu.online/about): Background, product philosophy, and portfolio of creator Eugen Kovalchuk.
 - [Privacy Policy](https://www.koshtu.online/privacy): Complete privacy and offline data retention policy.
 - [Terms & Support](https://www.koshtu.online/terms): Terms of use, subscription management, and user support contact.
 - [Account Deletion](https://www.koshtu.online/account-deletion): Instructions for instant local data wipe or account management.
 
-## Financial Blog Clusters (16 Bilingual Guides)
+## Financial Blog Clusters (17 Bilingual Guides)
 
 ### 1. Daily Budgeting & Allowance Systems
 - **[Pillar] [How to Calculate Daily Spending Automatically](https://www.koshtu.online/blog/yak-avtomatychno-rozrakhuvaty-vytraty-na-den)**: Exact daily budget formula, comparison of Google Sheets, SpendlyAI/Tuvvy, and offline-first Koshtu, plus Snowball and Even Spread modes.
 - [Daily Limit Rollover Modes](https://www.koshtu.online/blog/pravylo-shchodennoho-limitu): Snowball, Even Spread, and Piggy Bank daily budget models for managing leftovers.
 - [50/30/20, Kakeibo, or Pay Yourself First](https://www.koshtu.online/blog/50-30-20-kakeibo-chy-pay-yourself-first): Practical comparison of three leading budgeting methodologies to pick a sustainable routine.
+- [FOP Taxes in Ukraine 2026–2027: Rates, Limits & Day Job Rules](https://www.koshtu.online/blog/podatky-fop-2026-2027): 2026 vs 2027 Single Tax, Military Levy, and ESV rates, 100–150% PRRO penalties, ESV exemptions for employment/Diia.City, and separating tax reserves from daily spending.
 
 ### 2. Debt Elimination & Credit Hygiene
 - **[Pillar] [Debt Snowball, Avalanche, Snowflake & Hybrid Payoff](https://www.koshtu.online/blog/snihova-kulya-chy-lavyna)**: Mathematical vs psychological comparison of 4 debt elimination strategies plus the 3,000–5,000 UAH safety buffer.
