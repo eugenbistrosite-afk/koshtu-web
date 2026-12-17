@@ -2477,21 +2477,24 @@ html[lang="en"] [data-lang-block="uk"] {
 .blog-card {
   display: flex;
   flex-direction: column;
-  background-color: var(--bg-primary);
-  border: 1.5px solid rgba(17, 24, 39, 0.08);
-  border-radius: var(--radius-3xl);
+  background-color: #FFFFFF;
+  border: 1px solid rgba(15, 23, 42, 0.05);
+  border-radius: 22px;
   overflow: hidden;
   text-decoration: none;
   color: inherit;
-  transition: transform 400ms var(--ease-out-weighted),
-              box-shadow 400ms var(--ease-out-weighted),
-              border-color 300ms var(--ease-out-weighted);
+  box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.08),
+              0 2px 6px rgba(15, 23, 42, 0.03);
+  transition: transform 320ms var(--ease-out-weighted),
+              box-shadow 320ms var(--ease-out-weighted),
+              border-color 260ms var(--ease-out-weighted);
 }
 
 .blog-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 22px 44px rgba(17, 24, 39, 0.09);
-  border-color: rgba(13, 74, 53, 0.28);
+  transform: translateY(-2px);
+  border-color: rgba(15, 23, 42, 0.09);
+  box-shadow: 0 20px 44px -12px rgba(15, 23, 42, 0.12),
+              0 4px 12px rgba(15, 23, 42, 0.05);
 }
 
 /* Featured Section Fintech / Editorial Cards */
@@ -2501,9 +2504,6 @@ html[lang="en"] [data-lang-block="uk"] {
   border: 1px solid rgba(15, 23, 42, 0.04);
   box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.08),
               0 2px 6px rgba(15, 23, 42, 0.03);
-  transition: transform 320ms var(--ease-out-weighted),
-              box-shadow 320ms var(--ease-out-weighted),
-              border-color 260ms var(--ease-out-weighted);
 }
 
 .blog-featured-card:hover {
@@ -2582,38 +2582,101 @@ html[lang="en"] [data-lang-block="uk"] {
   overflow: hidden;
 }
 
+.article-hero-cover {
+  position: relative;
+  overflow: hidden;
+}
+
+.blog-cover > *,
+.article-hero-cover > * {
+  position: relative;
+  z-index: 2;
+}
+
+.blog-cover::after,
+.article-hero-cover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.045;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Mint (Budgeting): Fine Diagonal Stripes + Radial Glow */
 .blog-cover-mint {
-  background-color: var(--stage-mint);
+  background-color: #B8F6E0;
+  background-image:
+    repeating-linear-gradient(135deg, rgba(13, 74, 53, 0.07) 0px, rgba(13, 74, 53, 0.07) 1px, transparent 1px, transparent 14px),
+    radial-gradient(circle at 34% 26%, #E1FDF4 0%, #B8F6E0 54%, #8AEBC8 100%);
+  background-size: auto, 100% 100%;
   color: #0D4A35;
 }
 
+/* Cyan (Savings / Cushion): Micro Plus Crosshair Grid + Radial Glow */
 .blog-cover-cyan {
-  background-color: var(--stage-cyan);
+  background-color: #B9F2FC;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cpath d='M13 8v10M8 13h10' stroke='%23034B61' stroke-opacity='0.14' stroke-width='1.2' stroke-linecap='round'/%3E%3C/svg%3E"),
+    radial-gradient(circle at 36% 24%, #E4FBFF 0%, #B9F2FC 54%, #87E3F6 100%);
+  background-size: 26px 26px, 100% 100%;
+  background-position: 0 0, center center;
   color: #034B61;
 }
 
+/* Lavender (Psychology): Fine Dot Matrix + Radial Glow */
 .blog-cover-lavender {
-  background-color: var(--stage-lavender);
+  background-color: #E7DAFF;
+  background-image:
+    radial-gradient(rgba(59, 29, 112, 0.14) 1.25px, transparent 1.25px),
+    radial-gradient(circle at 38% 24%, #F5F0FF 0%, #E7DAFF 52%, #C9B2FA 100%);
+  background-size: 16px 16px, 100% 100%;
+  background-position: 0 0, center center;
   color: #3B1D70;
 }
 
+/* Peach (Success Stories): Architectural Diamond Grid + Radial Glow */
 .blog-cover-peach {
-  background-color: var(--stage-peach);
+  background-color: #FDE0BE;
+  background-image:
+    repeating-linear-gradient(45deg, rgba(112, 52, 10, 0.065) 0px, rgba(112, 52, 10, 0.065) 1px, transparent 1px, transparent 22px),
+    repeating-linear-gradient(-45deg, rgba(112, 52, 10, 0.065) 0px, rgba(112, 52, 10, 0.065) 1px, transparent 1px, transparent 22px),
+    radial-gradient(circle at 36% 24%, #FFF2E3 0%, #FDE0BE 54%, #FBC691 100%);
+  background-size: auto, auto, 100% 100%;
   color: #70340A;
 }
 
+/* Lime (Investing): Hairline Square Graph Grid + Radial Glow */
 .blog-cover-lime {
-  background-color: var(--stage-lime);
+  background-color: #DDF7A8;
+  background-image:
+    linear-gradient(to right, rgba(42, 69, 6, 0.085) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(42, 69, 6, 0.085) 1px, transparent 1px),
+    radial-gradient(circle at 34% 26%, #EEFCCD 0%, #D9F59B 54%, #BBE96A 100%);
+  background-size: 22px 22px, 22px 22px, 100% 100%;
+  background-position: 0 0, 0 0, center center;
   color: #2A4506;
 }
 
+/* Pink (Accent Fallback): Staggered Dot Pattern + Radial Glow */
 .blog-cover-pink {
-  background-color: var(--stage-pink);
+  background-color: #FCE7F3;
+  background-image:
+    radial-gradient(rgba(110, 22, 59, 0.11) 1.2px, transparent 1.2px),
+    radial-gradient(circle at 36% 24%, #FFF1F7 0%, #FCE7F3 54%, #F7C7E1 100%);
+  background-size: 18px 18px, 100% 100%;
   color: #6E163B;
 }
 
+/* Red (Debts / Credit): Horizontal Financial Ledger Lines + Radial Glow */
 .blog-cover-red {
-  background-color: var(--stage-red);
+  background-color: #FEE2E2;
+  background-image:
+    repeating-linear-gradient(to bottom, transparent 0px, transparent 17px, rgba(127, 29, 29, 0.075) 17px, rgba(127, 29, 29, 0.075) 18px),
+    radial-gradient(circle at 36% 24%, #FFF2F2 0%, #FEE2E2 54%, #FCC8C8 100%);
+  background-size: auto, 100% 100%;
   color: #7F1D1D;
 }
 
@@ -2636,33 +2699,75 @@ html[lang="en"] [data-lang-block="uk"] {
   padding: var(--sp-200);
 }
 
-.blog-featured-card .blog-cover-lavender {
-  background: radial-gradient(circle at 52% 28%, #F5F0FF 0%, #E7DAFF 54%, #DCCBFF 100%);
+.blog-cover-top-row {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
 }
 
-.blog-featured-card .blog-cover-lime {
-  background: radial-gradient(circle at 52% 28%, #F2FDDD 0%, #DEF7A8 54%, #CCF285 100%);
+.blog-cover-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: inherit;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
 }
 
-.blog-featured-card .blog-cover-mint {
-  background: radial-gradient(circle at 52% 28%, #DDFDF2 0%, #B8F7E0 54%, #9AEFD1 100%);
+.blog-cover-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.66);
+  border: 1px solid rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: inherit;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
 }
 
 .blog-cover-cat-icon {
   position: relative;
   z-index: 2;
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: rgba(255, 255, 255, 0.56);
-  border: 1px solid rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.86);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   color: inherit;
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.06);
+  transition: transform 300ms var(--ease-out-weighted);
+}
+
+.blog-cover-cat-icon.is-lg {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+}
+
+.blog-featured-card:hover .blog-cover-cat-icon {
+  transform: scale(1.04);
 }
 
 .blog-featured-card .blog-cover-headline {
@@ -2670,7 +2775,7 @@ html[lang="en"] [data-lang-block="uk"] {
   z-index: 2;
 }
 
-.blog-cover-glass-slot {
+.blog-cover .blog-cover-glass-slot {
   position: absolute;
   top: 47%;
   left: 50%;
@@ -2683,6 +2788,10 @@ html[lang="en"] [data-lang-block="uk"] {
   pointer-events: none;
   z-index: 1;
   transition: transform 360ms var(--ease-out-weighted);
+}
+
+.blog-cover .blog-cover-glass-slot:empty {
+  display: none;
 }
 
 .blog-card-horizontal .blog-cover-glass-slot {
@@ -2703,216 +2812,9 @@ html[lang="en"] [data-lang-block="uk"] {
   filter: drop-shadow(0 16px 24px rgba(15, 23, 42, 0.14));
 }
 
-/* 3D Frosted Glass Illustrations inside Featured Covers */
-.glass-scene {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-/* Psychology: Tilted Frosted Bank Card + Check Badge + Coins */
-.glass-orb {
-  position: absolute;
-  border-radius: 999px;
-  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.88), rgba(196, 181, 253, 0.36));
-  border: 1px solid rgba(255, 255, 255, 0.78);
-  box-shadow: 0 10px 20px rgba(59, 29, 112, 0.12);
-}
-
-.glass-orb-lg {
-  width: 44px;
-  height: 44px;
-  top: 12px;
-  left: 24px;
-}
-
-.glass-orb-sm {
-  width: 24px;
-  height: 24px;
-  bottom: 22px;
-  right: 26px;
-}
-
-.glass-bank-card {
-  position: relative;
-  width: 162px;
-  height: 102px;
-  padding: 14px 16px;
-  border-radius: 16px;
-  transform: rotate(-8deg);
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.74) 0%, rgba(255, 255, 255, 0.34) 100%);
-  border: 1.5px solid rgba(255, 255, 255, 0.84);
-  box-shadow: 0 18px 34px -10px rgba(59, 29, 112, 0.24),
-              inset 0 1px 0 rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.glass-bank-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.glass-chip {
-  width: 26px;
-  height: 19px;
-  border-radius: 5px;
-  background: linear-gradient(135deg, rgba(167, 139, 250, 0.55), rgba(255, 255, 255, 0.82));
-  border: 1px solid rgba(59, 29, 112, 0.2);
-}
-
-.glass-wave {
-  width: 16px;
-  height: 16px;
-  border-radius: 999px;
-  border: 2px solid rgba(59, 29, 112, 0.32);
-  border-left-color: transparent;
-  border-bottom-color: transparent;
-  transform: rotate(45deg);
-}
-
-.glass-bank-card-lines {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-
-.glass-line {
-  height: 6px;
-  border-radius: 999px;
-  background: rgba(59, 29, 112, 0.16);
-}
-
-.glass-line.is-wide { width: 78%; }
-.glass-line.is-short { width: 46%; background: rgba(59, 29, 112, 0.24); }
-
-.glass-check-badge {
-  position: absolute;
-  top: 14px;
-  right: 34px;
-  width: 38px;
-  height: 38px;
-  border-radius: 999px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(145deg, rgba(221, 214, 254, 0.92), rgba(196, 181, 253, 0.72));
-  border: 1.5px solid rgba(255, 255, 255, 0.92);
-  box-shadow: 0 12px 24px -6px rgba(59, 29, 112, 0.26);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-.glass-coin {
-  position: absolute;
-  bottom: 16px;
-  left: 34px;
-  width: 32px;
-  height: 32px;
-  border-radius: 999px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-mono);
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: #3B1D70;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.86), rgba(233, 213, 255, 0.56));
-  border: 1.5px solid rgba(255, 255, 255, 0.9);
-  box-shadow: 0 10px 20px -6px rgba(59, 29, 112, 0.24);
-}
-
-/* Investing: Isometric Glass Columns + $100 Coin */
-.glass-bars {
-  display: flex;
-  align-items: flex-end;
-  gap: 10px;
-  padding-top: 12px;
-}
-
-.glass-bar {
-  width: 24px;
-  border-radius: 9px 9px 5px 5px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0.36) 100%);
-  border: 1.5px solid rgba(255, 255, 255, 0.88);
-  box-shadow: 0 12px 22px -8px rgba(42, 69, 6, 0.22),
-              inset 0 1px 0 rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-}
-
-.glass-bar.bar-1 { height: 34px; }
-.glass-bar.bar-2 { height: 54px; }
-.glass-bar.bar-3 {
-  height: 76px;
-  background: linear-gradient(180deg, rgba(163, 230, 53, 0.82) 0%, rgba(255, 255, 255, 0.55) 100%);
-}
-
-.glass-coin-pill {
-  position: absolute;
-  top: 8px;
-  left: 14px;
-  padding: 5px 10px;
-  border-radius: 999px;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: #2A4506;
-  transform: rotate(-10deg);
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(217, 249, 157, 0.65));
-  border: 1.5px solid rgba(255, 255, 255, 0.92);
-  box-shadow: 0 10px 20px -6px rgba(42, 69, 6, 0.22);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-}
-
-/* Budgeting: Curved Glass Ribbon + Floating Capsule */
-.glass-ribbon-svg {
-  width: 148px;
-  height: 92px;
-  filter: drop-shadow(0 12px 18px rgba(13, 74, 53, 0.14));
-}
-
-.glass-capsule-badge {
-  position: absolute;
-  top: 10px;
-  left: 18px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 11px;
-  border-radius: 999px;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.84), rgba(167, 243, 208, 0.52));
-  border: 1.5px solid rgba(255, 255, 255, 0.9);
-  box-shadow: 0 10px 20px -6px rgba(13, 74, 53, 0.18);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-}
-
-.glass-capsule-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 999px;
-  background: #10B981;
-}
-
-.glass-capsule-bar {
-  width: 28px;
-  height: 5px;
-  border-radius: 999px;
-  background: rgba(13, 74, 53, 0.28);
-}
-
 .blog-grid .blog-cover {
   min-height: 212px;
-  border-radius: var(--radius-2xl);
+  border-radius: 16px;
   margin: var(--sp-200) var(--sp-200) 0;
 }
 
@@ -3019,6 +2921,10 @@ html[lang="en"] [data-lang-block="uk"] {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  width: fit-content;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background-color: #DAF8EC;
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 600;
@@ -3036,22 +2942,22 @@ html[lang="en"] [data-lang-block="uk"] {
   flex-shrink: 0;
 }
 
-.blog-cat-budgeting { color: #0D4A35; }
+.blog-cat-budgeting { color: #0D4A35; background-color: #DAF8EC; }
 .blog-cat-budgeting::before { background-color: #10B981; }
 
-.blog-cat-stories { color: #70340A; }
+.blog-cat-stories { color: #70340A; background-color: #FFEDD5; }
 .blog-cat-stories::before { background-color: #EA580C; }
 
-.blog-cat-psychology { color: #3B1D70; }
+.blog-cat-psychology { color: #3B1D70; background-color: #EFE7FF; }
 .blog-cat-psychology::before { background-color: #7C3AED; }
 
-.blog-cat-investing { color: #2A4506; }
+.blog-cat-investing { color: #2A4506; background-color: #EBF9C8; }
 .blog-cat-investing::before { background-color: #65A30D; }
 
-.blog-cat-savings { color: #034B61; }
+.blog-cat-savings { color: #034B61; background-color: #DCF5FC; }
 .blog-cat-savings::before { background-color: #0284C7; }
 
-.blog-cat-debts { color: #7F1D1D; }
+.blog-cat-debts { color: #7F1D1D; background-color: #FEE2E2; }
 .blog-cat-debts::before { background-color: #DC2626; }
 
 .blog-card-title {
@@ -3069,6 +2975,31 @@ html[lang="en"] [data-lang-block="uk"] {
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+.blog-card-meta-row {
+  margin-top: auto;
+  padding-top: var(--sp-100);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.blog-card-meta-row .blog-card-meta {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.blog-card-read-link {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #3B1D70;
+  transition: transform 220ms var(--ease-out-weighted);
+}
+
+.blog-featured-card:hover .blog-card-read-link {
+  transform: translateX(2px);
 }
 
 .blog-card-meta {
