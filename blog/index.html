@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=20261207b" />
+  <link rel="stylesheet" href="/styles.css?v=20261217a" />
 
   <!-- Structured Data: Blog & BreadcrumbList -->
   <script type="application/ld+json">
@@ -474,67 +474,109 @@
       </div>
     </section>
 
-    <!-- 2. FEATURED BLOG POST (Agenta asymmetric layout) -->
-    <section class="blog-section">
+    <!-- 2. FEATURED BLOG POST (Modern Fintech/Editorial asymmetric layout) -->
+    <section class="blog-section blog-section-featured">
       <div class="container">
         <div class="blog-section-label reveal-on-scroll" data-i18n="blog_featured_label">Обрана стаття</div>
 
-        <div class="blog-featured-grid">
+        <div class="blog-featured-grid" data-blog-featured-grid>
           <!-- Left Tall Main Featured Card (Lavender / Psychology) -->
-          <a href="/blog/chomu-z-kartky-groshi-znykayut-shvydshe" class="blog-card blog-featured-main reveal-on-scroll" style="--reveal-delay: 60ms">
+          <a href="/blog/chomu-z-kartky-groshi-znykayut-shvydshe" class="blog-card blog-featured-card blog-featured-main reveal-on-scroll" style="--reveal-delay: 60ms" data-featured-id="psychology">
             <div class="blog-cover blog-cover-lavender">
-              <span class="blog-cover-art" aria-hidden="true"><svg width="70" height="62" viewBox="0 0 96 84" fill="none"><rect x="8" y="20" width="66" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.78" stroke="#3B1D70" stroke-width="2.4"/>
-                    <rect x="8" y="31" width="66" height="9" fill="#3B1D70" fill-opacity="0.16"/>
-                    <rect x="18" y="48" width="16" height="6" rx="3" fill="#3B1D70" fill-opacity="0.45"/>
-                    <circle cx="72" cy="24" r="15" fill="#C4B5FD" stroke="#3B1D70" stroke-width="2.4"/>
-                    <path d="M67 24.5L70.5 28L77.5 20.5" stroke="#3B1D70" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-              <div class="blog-cover-headline" data-text-uk="Ефект Spendception у цифрах" data-text-en="The Spendception effect">Ефект Spendception у цифрах</div>
+              <span class="blog-cover-cat-icon" data-featured-icon aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3" /><line x1="2" y1="10" x2="22" y2="10" /><line x1="6" y1="15" x2="10" y2="15" /></svg>
+              </span>
+              <div class="blog-cover-glass-slot" data-featured-slot aria-hidden="true">
+                <div class="glass-scene glass-scene-psychology">
+                  <span class="glass-orb glass-orb-lg"></span>
+                  <span class="glass-orb glass-orb-sm"></span>
+                  <div class="glass-bank-card">
+                    <div class="glass-bank-card-top">
+                      <span class="glass-chip"></span>
+                      <span class="glass-wave"></span>
+                    </div>
+                    <div class="glass-bank-card-lines">
+                      <span class="glass-line is-wide"></span>
+                      <span class="glass-line is-short"></span>
+                    </div>
+                  </div>
+                  <div class="glass-check-badge">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3B1D70" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                  </div>
+                  <span class="glass-coin glass-coin-front">₴</span>
+                </div>
+              </div>
+              <div class="blog-cover-headline" data-featured-hook data-text-uk="Ефект Spendception у цифрах" data-text-en="The Spendception effect">Ефект Spendception у цифрах</div>
             </div>
 
             <div class="blog-card-body">
               <span class="blog-cat-tag blog-cat-psychology" data-i18n="blog_cat_psychology">Психологія</span>
-              <h2 class="heading-5 blog-card-title" data-text-uk="Чому з картки гроші зникають швидше, ніж готівкою" data-text-en="Why money disappears faster from a card than from cash">Чому з картки гроші зникають швидше, ніж готівкою</h2>
-              <p class="body-3 blog-card-excerpt" data-text-uk="Як безконтактна оплата прибирає природне гальмо мозку, чому середній чек зростає і як денний ліміт це виправляє." data-text-en="How contactless payments remove our brain's natural spending brake, why average tickets grow, and how a daily allowance fixes it.">Як безконтактна оплата прибирає природне гальмо мозку, чому середній чек зростає і як денний ліміт це виправляє.</p>
-              <div class="blog-card-meta" data-text-uk="1 груд 2026 · 5 хв читання" data-text-en="Dec 1, 2026 · 5 min read">1 груд 2026 · 5 хв читання</div>
+              <h2 class="heading-5 blog-card-title" data-featured-title data-text-uk="Чому з картки гроші зникають швидше, ніж готівкою" data-text-en="Why money disappears faster from a card than from cash">Чому з картки гроші зникають швидше, ніж готівкою</h2>
+              <p class="body-3 blog-card-excerpt" data-featured-excerpt data-text-uk="Як безконтактна оплата прибирає природне гальмо мозку, чому середній чек зростає і як денний ліміт це виправляє." data-text-en="How contactless payments remove our brain's natural spending brake, why average tickets grow, and how a daily allowance fixes it.">Як безконтактна оплата прибирає природне гальмо мозку, чому середній чек зростає і як денний ліміт це виправляє.</p>
+              <div class="blog-card-meta" data-featured-meta data-text-uk="1 груд 2026 · 5 хв читання" data-text-en="Dec 1, 2026 · 5 min read">1 груд 2026 · 5 хв читання</div>
             </div>
           </a>
 
           <!-- Right Stack: Two Horizontal Cards (Lime + Mint) -->
           <div class="blog-featured-side">
-            <a href="/blog/kudy-investuvaty-pershi-100" class="blog-card blog-card-horizontal reveal-on-scroll" style="--reveal-delay: 140ms">
+            <a href="/blog/kudy-investuvaty-pershi-100" class="blog-card blog-featured-card blog-card-horizontal reveal-on-scroll" style="--reveal-delay: 140ms" data-featured-id="investing">
               <div class="blog-cover blog-cover-lime">
-                <span class="blog-cover-art" aria-hidden="true"><svg width="44" height="40" viewBox="0 0 80 72" fill="none"><rect x="8" y="42" width="14" height="20" rx="5" fill="#FFFFFF" fill-opacity="0.78" stroke="#2A4506" stroke-width="2.2"/>
-                    <rect x="28" y="30" width="14" height="32" rx="5" fill="#FFFFFF" fill-opacity="0.88" stroke="#2A4506" stroke-width="2.2"/>
-                    <rect x="48" y="16" width="14" height="46" rx="5" fill="#A3E635" stroke="#2A4506" stroke-width="2.2"/>
-                    <path d="M12 28L34 16L58 8" stroke="#2A4506" stroke-width="2.6" stroke-linecap="round"/></svg></span>
-                <div class="blog-cover-headline" data-text-uk="Перші $100, Rule 72 та DCA" data-text-en="First $100, Rule 72 & DCA">Перші $100, Rule 72 та DCA</div>
+                <span class="blog-cover-cat-icon" data-featured-icon aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>
+                </span>
+                <div class="blog-cover-glass-slot" data-featured-slot aria-hidden="true">
+                  <div class="glass-scene glass-scene-investing">
+                    <div class="glass-bars">
+                      <span class="glass-bar bar-1"></span>
+                      <span class="glass-bar bar-2"></span>
+                      <span class="glass-bar bar-3"></span>
+                    </div>
+                    <div class="glass-coin-pill">$100</div>
+                  </div>
+                </div>
+                <div class="blog-cover-headline" data-featured-hook data-text-uk="Перші $100, Rule 72 та DCA" data-text-en="First $100, Rule 72 &amp; DCA">Перші $100, Rule 72 та DCA</div>
               </div>
 
               <div class="blog-card-body">
                 <div>
                   <span class="blog-cat-tag blog-cat-investing" data-i18n="blog_cat_investing">Інвестиції</span>
-                  <h3 class="heading-6 blog-card-title" style="margin-top: 8px;" data-text-uk="Куди інвестувати перші $100: правило 72, магія DCA та оцінка активів" data-text-en="Where to Invest Your First $100: Rule of 72, DCA & Asset Screening">Куди інвестувати перші $100: правило 72, магія DCA та оцінка активів</h3>
-                  <p class="body-4 blog-card-excerpt" style="margin-top: 6px;" data-text-uk="Дробні акції, чому регулярність перемагає спроби вгадати ринок і як читати P/E, P/B та комісії ETF." data-text-en="Fractional shares, why steady investing beats market timing, and screening P/E, P/B, and ETF fees.">Дробні акції, чому регулярність перемагає спроби вгадати ринок і як читати P/E, P/B та комісії ETF.</p>
+                  <h3 class="heading-6 blog-card-title" style="margin-top: 8px;" data-featured-title data-text-uk="Куди інвестувати перші $100: правило 72, магія DCA та оцінка активів" data-text-en="Where to Invest Your First $100: Rule of 72, DCA &amp; Asset Screening">Куди інвестувати перші $100: правило 72, магія DCA та оцінка активів</h3>
+                  <p class="body-4 blog-card-excerpt" style="margin-top: 6px;" data-featured-excerpt data-text-uk="Дробні акції, чому регулярність перемагає спроби вгадати ринок і як читати P/E, P/B та комісії ETF." data-text-en="Fractional shares, why steady investing beats market timing, and screening P/E, P/B, and ETF fees.">Дробні акції, чому регулярність перемагає спроби вгадати ринок і як читати P/E, P/B та комісії ETF.</p>
                 </div>
-                <div class="blog-card-meta" data-text-uk="1 груд 2026 · 5 хв читання" data-text-en="Dec 1, 2026 · 5 min read">1 груд 2026 · 5 хв читання</div>
+                <div class="blog-card-meta" data-featured-meta data-text-uk="1 груд 2026 · 5 хв читання" data-text-en="Dec 1, 2026 · 5 min read">1 груд 2026 · 5 хв читання</div>
               </div>
             </a>
 
-            <a href="/blog/pravylo-shchodennoho-limitu" class="blog-card blog-card-horizontal reveal-on-scroll" style="--reveal-delay: 220ms">
+            <a href="/blog/pravylo-shchodennoho-limitu" class="blog-card blog-featured-card blog-card-horizontal reveal-on-scroll" style="--reveal-delay: 220ms" data-featured-id="budgeting">
               <div class="blog-cover blog-cover-mint">
-                <span class="blog-cover-art" aria-hidden="true"><svg width="44" height="40" viewBox="0 0 64 64" fill="none"><rect x="8" y="12" width="48" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.78" stroke="#0D4A35" stroke-width="2.2"/>
-                    <path d="M18 38C22 28 30 22 46 22" stroke="#0D4A35" stroke-width="2.5" stroke-linecap="round"/>
-                    <circle cx="46" cy="22" r="4.5" fill="#5CE6B5" stroke="#0D4A35" stroke-width="2.2"/></svg></span>
-                <div class="blog-cover-headline" data-text-uk="Ваш безпечний ліміт на день" data-text-en="Your safe daily allowance">Ваш безпечний ліміт на день</div>
+                <span class="blog-cover-cat-icon" data-featured-icon aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+                </span>
+                <div class="blog-cover-glass-slot" data-featured-slot aria-hidden="true">
+                  <div class="glass-scene glass-scene-budgeting">
+                    <svg class="glass-ribbon-svg" viewBox="0 0 180 110" fill="none">
+                      <path d="M12 86C44 82 62 34 94 46C124 57 136 22 168 20" stroke="rgba(255,255,255,0.85)" stroke-width="14" stroke-linecap="round" />
+                      <path d="M12 86C44 82 62 34 94 46C124 57 136 22 168 20" stroke="#0D4A35" stroke-opacity="0.32" stroke-width="2.5" stroke-linecap="round" />
+                      <circle cx="48" cy="64" r="5" fill="#FFFFFF" stroke="#0D4A35" stroke-width="2" />
+                      <circle cx="94" cy="46" r="6" fill="#5CE6B5" stroke="#0D4A35" stroke-width="2" />
+                      <circle cx="152" cy="24" r="6.5" fill="#FFFFFF" stroke="#0D4A35" stroke-width="2" />
+                    </svg>
+                    <div class="glass-capsule-badge">
+                      <span class="glass-capsule-dot"></span>
+                      <span class="glass-capsule-bar"></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="blog-cover-headline" data-featured-hook data-text-uk="Ваш безпечний ліміт на день" data-text-en="Your safe daily allowance">Ваш безпечний ліміт на день</div>
               </div>
 
               <div class="blog-card-body">
                 <div>
                   <span class="blog-cat-tag blog-cat-budgeting" data-i18n="blog_cat_budgeting">Бюджет</span>
-                  <h3 class="heading-6 blog-card-title" style="margin-top: 8px;" data-text-uk="Щоденний ліміт замість жорстких рамок: 3 сценарії для залишку" data-text-en="Daily Limit Instead of Rigid Rules: 3 Ways to Handle Unspent Cash">Щоденний ліміт замість жорстких рамок: 3 сценарії для залишку</h3>
-                  <p class="body-4 blog-card-excerpt" style="margin-top: 6px;" data-text-uk="Проста формула денного бюджету та 3 моделі розподілу заощадженого: Снігова куля, Плавний розподіл і Скарбничка." data-text-en="Simple daily budget formula plus Snowball, Even Spread, and Piggy Bank leftover modes.">Проста формула денного бюджету та 3 моделі розподілу заощадженого: Снігова куля, Плавний розподіл і Скарбничка.</p>
+                  <h3 class="heading-6 blog-card-title" style="margin-top: 8px;" data-featured-title data-text-uk="Щоденний ліміт замість жорстких рамок: 3 сценарії для залишку" data-text-en="Daily Limit Instead of Rigid Rules: 3 Ways to Handle Unspent Cash">Щоденний ліміт замість жорстких рамок: 3 сценарії для залишку</h3>
+                  <p class="body-4 blog-card-excerpt" style="margin-top: 6px;" data-featured-excerpt data-text-uk="Проста формула денного бюджету та 3 моделі розподілу заощадженого: Снігова куля, Плавний розподіл і Скарбничка." data-text-en="Simple daily budget formula plus Snowball, Even Spread, and Piggy Bank leftover modes.">Проста формула денного бюджету та 3 моделі розподілу заощадженого: Снігова куля, Плавний розподіл і Скарбничка.</p>
                 </div>
-                <div class="blog-card-meta" data-text-uk="28 лис 2026 · 5 хв читання" data-text-en="Nov 28, 2026 · 5 min read">28 лис 2026 · 5 хв читання</div>
+                <div class="blog-card-meta" data-featured-meta data-text-uk="28 лис 2026 · 5 хв читання" data-text-en="Nov 28, 2026 · 5 min read">28 лис 2026 · 5 хв читання</div>
               </div>
             </a>
           </div>
@@ -909,6 +951,7 @@
     </div>
   </footer>
 
-  <script src="/app.js?v=20261214a" defer></script>
+  <script src="/blog/featured-cards.js?v=20261217a" defer></script>
+  <script src="/app.js?v=20261217a" defer></script>
 </body>
 </html>
